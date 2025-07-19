@@ -1,0 +1,1085 @@
+0	00:52:27.119	Expert Agresive Scalper BTCUSDm,H1: loaded successfully
+0	00:52:28.453	Expert Agresive Scalper BTCUSDm,H1: removed
+0	00:52:37.582	Expert Agresive Scalper BTCUSDm,H1: loaded successfully
+0	00:52:39.142	Agresive Scalper BTCUSDm,H1 inputs: LotSize=0.1; Slippage=3; MagicNumber=12345; 
+0	00:52:39.162	Agresive Scalper BTCUSDm,H1: initialized
+0	00:52:39.344	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	00:52:39.344	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	00:52:39.764	Agresive Scalper BTCUSDm,H1: open #790651462 buy stop 0.10 BTCUSDm at 117543.38 ok
+0	00:52:39.764	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-3 di 117543.38
+2	00:52:40.195	Agresive Scalper BTCUSDm,H1: open #790651463 buy stop 0.10 BTCUSDm at 117713.22 ok
+0	00:52:40.195	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-4 di 117713.22
+0	00:52:40.195	Agresive Scalper BTCUSDm,H1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	00:52:40.473	Agresive Scalper BTCUSDm,H1: open #790651464 buy 0.10 BTCUSDm at 117382.76 ok
+0	00:52:40.473	Agresive Scalper BTCUSDm,H1: ? Averaging BUY @ 117387.17
+0	00:59:58.057	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+2	00:59:58.392	Agresive Scalper BTCUSDm,H1: open #790651963 buy stop 0.10 BTCUSDm at 117438.78 ok
+0	00:59:58.392	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-2 di 117438.78
+2	00:59:58.873	Agresive Scalper BTCUSDm,H1: open #790651986 buy stop 0.10 BTCUSDm at 117601.69 ok
+0	00:59:58.873	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-3 di 117601.69
+2	00:59:59.289	Agresive Scalper BTCUSDm,H1: open #790652000 buy stop 0.10 BTCUSDm at 117764.60 ok
+0	00:59:59.289	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-4 di 117764.6
+0	00:59:59.289	Agresive Scalper BTCUSDm,H1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	00:59:59.874	Agresive Scalper BTCUSDm,H1: open #790652010 buy 0.10 BTCUSDm at 117421.73 ok
+0	00:59:59.874	Agresive Scalper BTCUSDm,H1: ? Averaging BUY @ 117436.19
+0	01:04:59.296	Agresive Scalper BTCUSDm,H1: uninit reason 2
+0	01:04:59.298	Expert Agresive Scalper BTCUSDm,H1: removed
+0	01:04:59.310	Expert Agresive Scalper BTCUSDm,H1: loaded successfully
+0	01:04:59.329	Agresive Scalper BTCUSDm,H1: initialized
+0	01:04:59.332	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+2	01:04:59.622	Agresive Scalper BTCUSDm,H1: open #790652416 buy stop 0.10 BTCUSDm at 117439.52 ok
+0	01:04:59.622	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-2 di 117439.52
+2	01:05:00.104	Agresive Scalper BTCUSDm,H1: open #790652417 buy stop 0.10 BTCUSDm at 117602.80 ok
+0	01:05:00.104	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-3 di 117602.8
+2	01:05:00.395	Agresive Scalper BTCUSDm,H1: open #790652418 buy stop 0.10 BTCUSDm at 117766.09 ok
+0	01:05:00.395	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-4 di 117766.09
+0	01:05:00.395	Agresive Scalper BTCUSDm,H1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	01:05:00.840	Agresive Scalper BTCUSDm,H1: open #790652420 buy 0.10 BTCUSDm at 117435.95 ok
+0	01:05:00.840	Agresive Scalper BTCUSDm,H1: ? Averaging BUY @ 117428.11
+0	01:12:52.413	Agresive Scalper BTCUSDm,H1: uninit reason 2
+0	01:12:52.415	Expert Agresive Scalper BTCUSDm,H1: removed
+0	01:12:52.425	Expert Agresive Scalper BTCUSDm,H1: loaded successfully
+0	01:12:52.441	Agresive Scalper BTCUSDm,H1: initialized
+0	01:12:52.468	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+2	01:12:52.768	Agresive Scalper BTCUSDm,H1: open #790653014 buy stop 0.10 BTCUSDm at 117439.56 ok
+0	01:12:52.768	Agresive Scalper BTCUSDm,H1: ? BUYSTOP ke-2 di 117439.56
+0	01:12:52.768	Agresive Scalper BTCUSDm,H1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	01:12:53.289	Agresive Scalper BTCUSDm,H1: open #790653015 buy 0.10 BTCUSDm at 117428.02 ok
+0	01:12:53.289	Agresive Scalper BTCUSDm,H1: ? Averaging BUY @ 117428.21
+0	01:13:17.994	Agresive Scalper BTCUSDm,H1: uninit reason 9
+0	01:13:18.158	Expert Agresive Scalper BTCUSDm,H1: removed
+0	01:13:20.678	Expert Agresive Scalper BTCUSDm,H1: loaded successfully
+0	01:13:20.679	Agresive Scalper BTCUSDm,H1 inputs: LotSize=0.1; Slippage=3; MagicNumber=12345; 
+0	01:13:20.710	Expert Agresive Scalper BTCUSDm,H1: loaded successfully
+0	01:13:20.710	Agresive Scalper BTCUSDm,H1 inputs: LotSize=0.1; Slippage=3; MagicNumber=12345; 
+0	01:13:22.959	Agresive Scalper BTCUSDm,H1: initialized
+0	01:13:22.961	Agresive Scalper BTCUSDm,H1: initialized
+0	01:13:23.023	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	01:13:23.023	Agresive Scalper BTCUSDm,H1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	01:13:23.023	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	01:13:23.023	Agresive Scalper BTCUSDm,H1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	01:13:23.315	Agresive Scalper BTCUSDm,H1: ? Gagal averaging BUY. Error: 136
+2	01:13:23.315	Agresive Scalper BTCUSDm,H1: open #790653031 buy 0.10 BTCUSDm at 117428.20 ok
+0	01:13:23.315	Agresive Scalper BTCUSDm,H1: ? Averaging BUY @ 117429.34
+0	01:13:32.407	Agresive Scalper BTCUSDm,H1: uninit reason 1
+0	01:13:32.423	Expert Agresive Scalper BTCUSDm,H1: removed
+0	01:13:32.436	Expert Agresive Scalper BTCUSDm,H1: loaded successfully
+0	01:13:37.876	Agresive Scalper BTCUSDm,H1 inputs: LotSize=0.1; Slippage=3; MagicNumber=12345; 
+0	01:13:37.895	Agresive Scalper BTCUSDm,H1: initialized
+0	01:13:38.038	Agresive Scalper BTCUSDm,H1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	01:13:38.038	Agresive Scalper BTCUSDm,H1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	01:13:38.140	Agresive Scalper BTCUSDm,H1: ? Gagal averaging BUY. Error: 134
+0	01:15:47.543	Agresive Scalper BTCUSDm,H1: uninit reason 4
+0	01:15:47.558	Expert Agresive Scalper BTCUSDm,H1: removed
+0	01:15:54.089	Agresive Scalper BTCUSDm,H1: uninit reason 3
+0	01:15:54.165	Agresive Scalper BTCUSDm,M1: initialized
+0	01:15:54.437	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+2	01:15:54.708	Agresive Scalper BTCUSDm,M1: open #790653137 buy stop 0.10 BTCUSDm at 117427.82 ok
+0	01:15:54.708	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-2 di 117427.82
+2	01:15:55.253	Agresive Scalper BTCUSDm,M1: open #790653138 buy stop 0.10 BTCUSDm at 117437.44 ok
+0	01:15:55.253	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117437.44
+2	01:15:55.653	Agresive Scalper BTCUSDm,M1: open #790653139 buy stop 0.10 BTCUSDm at 117447.05 ok
+0	01:15:55.653	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117447.05
+0	01:15:55.653	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	01:15:55.762	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	01:15:57.916	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:16:58.066	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	01:16:58.066	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	01:16:58.066	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	01:16:58.066	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	01:16:58.066	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	01:16:58.345	Agresive Scalper BTCUSDm,M1: open #790653293 buy 0.10 BTCUSDm at 117443.21 ok
+0	01:16:58.345	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117442.45
+0	01:17:58.384	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:18:57.944	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:19:58.196	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:20:57.888	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:21:57.788	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:22:57.962	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:23:57.950	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:24:59.240	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:25:57.767	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:26:57.794	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:27:58.087	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:28:57.803	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:29:57.751	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:30:57.877	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:31:57.780	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:32:58.175	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:33:57.967	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	01:33:57.967	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	01:33:57.967	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	01:33:57.967	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	01:33:57.967	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	01:33:58.345	Agresive Scalper BTCUSDm,M1: open #790654319 buy 0.10 BTCUSDm at 117437.32 ok
+0	01:33:58.345	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117437.3
+0	01:34:57.801	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:35:57.853	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:36:57.944	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:37:57.848	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:38:57.882	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:39:58.052	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:40:57.876	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:41:57.800	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:42:57.866	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:43:57.854	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:44:57.828	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:45:58.122	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:46:57.869	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:47:57.962	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:48:57.855	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:50:09.003	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:50:57.757	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:51:57.826	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:52:57.766	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:53:57.757	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:54:57.801	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:55:57.980	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:57:00.176	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	01:58:00.451	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	01:59:00.129	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	01:59:00.129	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	01:59:00.129	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	01:59:00.129	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	01:59:00.129	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	01:59:00.540	Agresive Scalper BTCUSDm,M1: open #790655593 buy 0.10 BTCUSDm at 117491.17 ok
+0	01:59:00.540	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117490.63
+0	02:00:00.166	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:01:00.166	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:01:00.166	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:01:00.166	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:01:00.166	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:01:00.166	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:01:00.279	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:02:00.136	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:03:00.362	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:03:00.362	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:03:00.362	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:03:00.362	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:03:00.362	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:03:00.445	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:04:00.501	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:04:00.501	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:04:00.501	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:04:00.501	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:04:00.501	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	02:04:00.983	Agresive Scalper BTCUSDm,M1: open #790656349 buy 0.10 BTCUSDm at 117527.15 ok
+0	02:04:00.983	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117531.64
+0	02:05:00.270	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:06:00.180	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:06:00.180	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:06:00.180	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:06:00.180	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:06:00.180	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:06:00.180	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:07:00.224	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:07:00.224	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:07:00.224	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:07:00.224	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:07:00.224	Agresive Scalper BTCUSDm,M1: ? Profit total BUY >= 0. Close semua posisi.
+2	02:07:00.550	Agresive Scalper BTCUSDm,M1: close #790656349 buy 0.10 BTCUSDm at 117527.15 at price 117517.51
+0	02:07:00.550	Agresive Scalper BTCUSDm,M1: ? Closed BUY #790656349
+2	02:07:00.784	Agresive Scalper BTCUSDm,M1: close #790655593 buy 0.10 BTCUSDm at 117491.17 at price 117515.34
+0	02:07:00.784	Agresive Scalper BTCUSDm,M1: ? Closed BUY #790655593
+2	02:07:01.110	Agresive Scalper BTCUSDm,M1: close #790654319 buy 0.10 BTCUSDm at 117437.32 at price 117510.28
+0	02:07:01.110	Agresive Scalper BTCUSDm,M1: ? Closed BUY #790654319
+2	02:07:01.418	Agresive Scalper BTCUSDm,M1: close #790653293 buy 0.10 BTCUSDm at 117443.21 at price 117510.40
+0	02:07:01.418	Agresive Scalper BTCUSDm,M1: ? Closed BUY #790653293
+2	02:07:01.712	Agresive Scalper BTCUSDm,M1: close #790653139 buy 0.10 BTCUSDm at 117447.05 at price 117510.51
+0	02:07:01.712	Agresive Scalper BTCUSDm,M1: ? Closed BUY #790653139
+2	02:07:02.222	Agresive Scalper BTCUSDm,M1: close #790653138 buy 0.10 BTCUSDm at 117437.44 at price 117510.41
+0	02:07:02.222	Agresive Scalper BTCUSDm,M1: ? Closed BUY #790653138
+2	02:07:02.452	Agresive Scalper BTCUSDm,M1: close #790653137 buy 0.10 BTCUSDm at 117427.82 at price 117517.60
+0	02:07:02.452	Agresive Scalper BTCUSDm,M1: ? Closed BUY #790653137
+0	02:07:02.560	Agresive Scalper BTCUSDm,M1: ? Gagal close BUY #790474835 Error:132
+0	02:08:00.130	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:08:00.130	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:08:00.130	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:08:00.130	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:08:00.130	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	02:08:00.408	Agresive Scalper BTCUSDm,M1: open #790656826 buy 0.10 BTCUSDm at 117567.17 ok
+0	02:08:00.408	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117567.03
+0	02:09:00.271	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:10:00.330	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:10:00.330	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:10:00.330	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:10:00.330	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:10:00.330	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	02:10:00.730	Agresive Scalper BTCUSDm,M1: open #790657141 buy 0.10 BTCUSDm at 117563.04 ok
+0	02:10:00.730	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117575.44
+0	02:11:00.204	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:12:00.246	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:12:00.246	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:12:00.246	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:12:00.246	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:12:00.246	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	02:12:00.635	Agresive Scalper BTCUSDm,M1: open #790657290 buy 0.10 BTCUSDm at 117580.53 ok
+0	02:12:00.635	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117587.59
+0	02:13:00.148	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:14:00.085	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:15:00.135	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:16:00.167	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:16:00.167	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	02:16:00.431	Agresive Scalper BTCUSDm,M1: open #790657430 buy stop 0.10 BTCUSDm at 117570.57 ok
+0	02:16:00.431	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117570.57
+2	02:16:00.725	Agresive Scalper BTCUSDm,M1: open #790657434 buy stop 0.10 BTCUSDm at 117577.99 ok
+0	02:16:00.725	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117577.99
+0	02:16:00.725	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	02:16:01.004	Agresive Scalper BTCUSDm,M1: open #790657437 buy 0.10 BTCUSDm at 117572.62 ok
+0	02:16:01.004	Agresive Scalper BTCUSDm,M1: ? Averaging BUY @ 117569.85
+0	02:17:00.071	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:17:00.071	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:17:00.071	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:17:00.071	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:17:00.071	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:17:00.183	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:18:00.122	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:19:00.090	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:19:00.090	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:19:00.090	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:19:00.090	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:19:00.090	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:19:00.202	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:20:00.175	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:21:00.289	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:21:00.289	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	02:21:00.835	Agresive Scalper BTCUSDm,M1: open #790657957 buy stop 0.10 BTCUSDm at 117607.03 ok
+0	02:21:00.835	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117607.03
+2	02:21:01.283	Agresive Scalper BTCUSDm,M1: open #790657959 buy stop 0.10 BTCUSDm at 117614.58 ok
+0	02:21:01.283	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117614.58
+0	02:21:01.283	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:21:01.559	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:22:00.077	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:22:00.077	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:22:00.078	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	02:22:00.360	Agresive Scalper BTCUSDm,M1: open #790657972 buy stop 0.10 BTCUSDm at 117614.68 ok
+0	02:22:00.360	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117614.68
+0	02:22:00.360	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:22:00.468	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:23:00.059	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:24:00.291	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:25:00.202	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:26:00.444	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:27:00.310	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:28:00.055	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:29:00.154	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:30:00.139	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:31:00.145	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	02:32:00.107	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	02:33:00.364	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	02:34:00.158	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:35:00.271	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	02:36:00.101	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:36:00.101	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:36:00.101	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:36:00.101	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:36:00.101	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:36:00.101	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:37:00.298	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:38:00.133	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:39:00.102	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:40:00.065	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:40:00.065	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:40:00.065	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:40:00.065	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:40:00.065	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:40:00.065	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:41:00.329	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:42:00.176	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:42:00.176	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:42:00.176	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:42:00.176	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:42:00.176	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:42:00.176	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:43:00.067	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:44:00.128	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:45:00.235	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:45:00.235	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:45:00.235	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:45:00.235	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:45:00.235	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:45:00.235	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:46:00.245	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:46:00.245	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:46:00.245	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:46:00.245	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:46:00.245	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:46:00.333	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:47:01.163	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:47:01.163	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:47:01.163	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:47:01.163	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:47:01.163	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:47:01.255	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:48:00.090	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:49:01.145	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:50:00.092	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:50:00.092	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:50:00.092	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	02:50:00.328	Agresive Scalper BTCUSDm,M1: open #790660275 buy stop 0.10 BTCUSDm at 117566.23 ok
+0	02:50:00.328	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117566.23
+0	02:50:00.328	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:50:00.328	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:51:00.082	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:52:00.181	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:53:00.086	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	02:54:00.313	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:55:00.222	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:55:00.222	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:55:00.222	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:55:00.222	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:55:00.222	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:55:00.222	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:56:00.123	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:57:00.234	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	02:58:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:58:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:58:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	02:58:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	02:58:00.304	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:58:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	02:59:00.087	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	02:59:00.087	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	02:59:00.087	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	02:59:00.363	Agresive Scalper BTCUSDm,M1: open #790660781 buy stop 0.10 BTCUSDm at 117535.47 ok
+0	02:59:00.363	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117535.47
+0	02:59:00.363	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	02:59:00.363	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	03:00:00.157	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	03:00:00.157	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	03:00:00.157	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	03:00:00.433	Agresive Scalper BTCUSDm,M1: open #790660835 buy stop 0.10 BTCUSDm at 117539.18 ok
+0	03:00:00.433	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117539.18
+0	03:00:00.433	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	03:00:00.433	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	03:01:00.131	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:02:00.164	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:03:00.154	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:04:00.161	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:05:00.162	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:06:00.037	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:07:00.114	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:08:00.084	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:09:00.268	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:10:00.397	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:11:00.301	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:12:00.293	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:13:00.221	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:14:00.220	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:15:00.220	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:16:00.192	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:17:00.072	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:18:00.032	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:19:00.059	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:20:00.169	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:21:00.103	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:22:00.180	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:23:00.160	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:24:00.155	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:25:00.383	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:26:00.188	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:27:00.104	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:28:00.279	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:29:00.056	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:30:00.313	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:31:00.227	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:32:00.221	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:33:00.100	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:34:00.149	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:35:00.156	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:36:00.149	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:37:00.167	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:38:00.167	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:39:00.130	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:40:00.288	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:41:00.117	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:42:00.199	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:43:00.118	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:44:00.134	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:45:00.125	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:46:00.094	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:47:00.224	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:48:00.148	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:49:00.120	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:50:00.239	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:51:00.238	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:52:00.071	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:53:00.145	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:54:00.095	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:55:00.085	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:56:00.305	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:57:00.089	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	03:58:00.394	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	03:59:00.215	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:00:00.090	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:01:00.113	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:02:00.227	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:03:00.026	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:04:00.225	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:05:00.081	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:06:00.138	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:07:01.160	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:08:00.161	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:09:00.088	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:10:00.044	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:11:00.053	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:12:00.291	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:13:00.186	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:14:00.182	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:15:00.200	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:16:00.117	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:17:00.073	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:18:00.031	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:19:00.331	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:20:00.026	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:21:10.469	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:22:00.110	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:23:00.242	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	04:24:00.179	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:25:00.150	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:26:00.201	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:26:00.201	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:26:00.201	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:26:00.201	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:26:00.201	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:26:00.201	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:27:00.297	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:27:00.297	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:27:00.297	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	04:27:00.598	Agresive Scalper BTCUSDm,M1: open #790667926 buy stop 0.10 BTCUSDm at 117267.83 ok
+0	04:27:00.598	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117267.83
+0	04:27:00.598	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:27:00.598	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:28:00.180	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:29:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:29:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:29:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:29:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:29:00.131	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:29:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:30:00.121	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:31:00.050	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:32:00.129	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:33:00.088	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:33:00.088	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:33:00.088	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:33:00.088	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:33:00.088	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:33:00.088	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:34:00.045	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:34:00.045	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:34:00.045	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	04:34:00.343	Agresive Scalper BTCUSDm,M1: open #790668826 buy stop 0.10 BTCUSDm at 117306.73 ok
+0	04:34:00.343	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117306.73
+0	04:34:00.343	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:34:00.343	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:35:00.061	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:36:00.116	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:37:00.645	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:37:00.645	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:37:00.645	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:37:00.645	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:37:00.645	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:37:00.645	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:38:00.349	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:38:00.349	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:38:00.349	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:38:00.349	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:38:00.349	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:38:00.349	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:39:00.357	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:40:00.033	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:40:00.033	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:40:00.033	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:40:00.033	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:40:00.033	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:40:00.033	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:41:00.042	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:42:00.275	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:42:00.275	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	04:42:00.790	Agresive Scalper BTCUSDm,M1: open #790670083 buy stop 0.10 BTCUSDm at 117419.74 ok
+0	04:42:00.790	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117419.74
+2	04:42:01.206	Agresive Scalper BTCUSDm,M1: open #790670089 buy stop 0.10 BTCUSDm at 117431.44 ok
+0	04:42:01.206	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117431.44
+0	04:42:01.206	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:42:01.206	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:43:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:43:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:43:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:43:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:43:00.304	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:43:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:44:00.315	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:44:00.315	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:44:00.315	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:44:00.315	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:44:00.315	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:44:00.315	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:45:00.325	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:45:00.325	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	04:45:00.703	Agresive Scalper BTCUSDm,M1: open #790670650 buy stop 0.10 BTCUSDm at 117526.71 ok
+0	04:45:00.703	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117526.71
+2	04:45:00.964	Agresive Scalper BTCUSDm,M1: open #790670659 buy stop 0.10 BTCUSDm at 117538.06 ok
+0	04:45:00.964	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117538.06
+0	04:45:00.964	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:45:00.964	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:46:18.317	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:47:00.302	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:48:00.024	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:49:00.316	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:50:00.216	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:51:00.338	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:51:00.338	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:51:00.338	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:51:00.338	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:51:00.338	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:51:00.338	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:52:00.334	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:52:00.334	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	04:52:00.837	Agresive Scalper BTCUSDm,M1: open #790671475 buy stop 0.10 BTCUSDm at 117432.61 ok
+0	04:52:00.837	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117432.61
+2	04:52:01.101	Agresive Scalper BTCUSDm,M1: open #790671480 buy stop 0.10 BTCUSDm at 117443.67 ok
+0	04:52:01.101	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117443.67
+0	04:52:01.101	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:52:01.101	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:53:00.252	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:54:00.050	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:54:00.050	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:54:00.050	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	04:54:00.319	Agresive Scalper BTCUSDm,M1: open #790671576 buy stop 0.10 BTCUSDm at 117434.54 ok
+0	04:54:00.319	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117434.54
+0	04:54:00.319	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:54:00.319	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:55:00.052	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:56:00.155	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	04:57:00.108	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:57:00.108	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	04:57:00.362	Agresive Scalper BTCUSDm,M1: open #790671641 buy stop 0.10 BTCUSDm at 117429.82 ok
+0	04:57:00.362	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117429.82
+2	04:57:00.653	Agresive Scalper BTCUSDm,M1: open #790671647 buy stop 0.10 BTCUSDm at 117439.50 ok
+0	04:57:00.653	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117439.5
+0	04:57:00.653	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:57:00.653	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:58:00.374	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	04:58:00.374	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	04:58:00.374	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	04:58:00.374	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	04:58:00.374	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	04:58:00.374	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	04:59:00.389	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:00:00.185	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:00:00.185	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:00:00.185	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	05:00:00.185	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	05:00:00.185	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:00:00.185	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:01:00.074	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:01:00.074	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:01:00.074	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	05:01:00.074	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	05:01:00.074	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:01:00.074	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:02:00.091	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:03:00.114	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:04:00.009	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:04:00.009	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:04:00.009	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	05:04:00.009	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	05:04:00.009	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:04:00.009	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:05:00.087	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:06:00.228	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:07:00.247	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:07:00.247	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	05:07:00.651	Agresive Scalper BTCUSDm,M1: open #790672509 buy stop 0.10 BTCUSDm at 117424.67 ok
+0	05:07:00.651	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 117424.67
+2	05:07:00.930	Agresive Scalper BTCUSDm,M1: open #790672512 buy stop 0.10 BTCUSDm at 117434.31 ok
+0	05:07:00.930	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117434.31
+0	05:07:00.930	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:07:00.930	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:08:00.134	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:09:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:09:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:09:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	05:09:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	05:09:00.131	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:09:00.131	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:10:00.375	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:11:00.036	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:12:00.256	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:13:00.010	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:13:00.010	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:13:00.010	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	05:13:00.010	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	05:13:00.010	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:13:00.010	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:14:00.068	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:14:59.998	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:14:59.998	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:14:59.998	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	05:15:00.221	Agresive Scalper BTCUSDm,M1: open #790672993 buy stop 0.10 BTCUSDm at 117439.36 ok
+0	05:15:00.221	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117439.36
+0	05:15:00.221	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:15:00.221	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:16:00.190	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:17:00.103	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:18:00.064	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:19:00.063	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:20:00.120	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:21:00.232	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:22:00.025	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:23:00.260	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:24:00.072	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:25:00.153	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:26:00.267	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:27:00.457	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:28:00.162	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:28:59.981	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:30:00.075	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:31:00.031	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:32:00.057	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:32:59.988	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:32:59.988	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:32:59.988	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	05:32:59.988	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	05:32:59.988	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:32:59.988	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:34:00.041	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	05:34:00.041	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	05:34:00.041	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	05:34:00.310	Agresive Scalper BTCUSDm,M1: open #790674929 buy stop 0.10 BTCUSDm at 117466.41 ok
+0	05:34:00.310	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 117466.41
+0	05:34:00.310	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	05:34:00.310	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	05:35:00.038	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:36:01.029	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:37:00.233	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:38:00.234	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:39:00.033	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:40:00.020	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:41:00.028	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:42:00.026	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:43:00.098	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:44:00.174	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:45:00.174	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:46:00.096	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:47:00.181	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:48:00.334	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:49:00.086	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:50:00.516	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:51:00.137	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:52:00.361	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:53:00.038	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:54:00.029	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:55:00.144	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:56:00.248	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:57:00.114	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	05:58:00.279	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	05:59:00.050	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:00:00.183	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:01:00.089	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:02:00.023	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:03:00.086	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:04:01.129	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:05:00.314	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:06:00.118	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:07:00.131	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:08:00.117	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:09:00.114	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:10:00.248	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:11:00.414	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:12:00.037	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:13:00.014	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:14:00.024	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:15:00.028	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:16:00.112	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:16:59.990	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:18:00.115	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:19:00.187	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:20:00.293	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:21:00.135	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:22:00.075	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:23:00.231	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:23:59.999	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:24:59.995	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:25:59.975	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:27:01.605	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:28:00.254	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:29:00.358	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:30:00.008	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:31:00.178	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:32:00.085	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	06:33:00.060	Agresive Scalper BTCUSDm,M1: ? Harga belum di atas Kumo (Ichimoku Cloud). Tidak entry.
+0	06:33:10.530	Agresive Scalper BTCUSDm,M1: uninit reason 1
+0	06:33:10.542	Expert Agresive Scalper BTCUSDm,M1: removed
+0	06:33:10.568	Expert Madum Scalper EA V6 With SL BTCUSDm,M1: loaded successfully
+0	06:33:38.581	Madum Scalper EA V6 With SL BTCUSDm,M1 inputs: IndicatorName=Big Profit Scalper; LotSize=1.0; Slippage=5; TakeProfitPips=3000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1200; TrailingStartPips=2000; TrailingStepPips=200; MagicNumber=111111; StopLossPips=1000; 
+0	06:33:38.601	Madum Scalper EA V6 With SL BTCUSDm,M1: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	06:33:38.601	Madum Scalper EA V6 With SL BTCUSDm,M1: ?? StopsLevel broker: 0.0 point(s)
+1	06:33:38.641	Big Profit Scalper BTCUSDm,M1: cannot set timer (1)
+0	06:33:38.728	Madum Scalper EA V6 With SL BTCUSDm,M1: initialized
+0	06:33:53.499	Madum Scalper EA V6 With SL BTCUSDm,M1: uninit reason 3
+0	06:33:53.505	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	06:33:53.505	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	06:33:53.532	Big Profit Scalper BTCUSDm,M5: cannot set timer (1)
+0	06:33:53.595	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	06:34:13.174	Custom indicator Big Profit Scalper BTCUSDm,M5: loaded successfully
+0	06:34:15.034	Big Profit Scalper BTCUSDm,M5: initialized
+0	07:00:00.122	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper BUY @ 117381.80, TP 117381.90, SL 117381.75
+0	07:00:00.189	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	07:15:00.088	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper SELL @ 117277.72, TP 117277.62, SL 117277.77
+0	07:20:00.128	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal SELL STOP: Error 130
+0	08:40:00.703	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper BUY @ 117464.29, TP 117464.39, SL 117464.24
+0	08:40:00.754	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	09:14:59.965	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper SELL @ 117414.97, TP 117414.87, SL 117415.02
+0	09:20:00.237	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal SELL STOP: Error 130
+0	09:49:59.980	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper BUY @ 117493.87, TP 117493.97, SL 117493.82
+0	09:50:00.040	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	12:25:00.006	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper SELL @ 117764.35, TP 117764.25, SL 117764.40
+0	12:29:59.987	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	12:35:00.007	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+2	12:40:00.530	Madum Scalper EA V6 With SL BTCUSDm,M5: open #790716744 sell stop 1.00 BTCUSDm at 117810.38 sl: 117820.38 tp: 117780.38 ok
+0	12:40:00.530	Madum Scalper EA V6 With SL BTCUSDm,M5: ? SELL STOP order placed at 117810.38
+0	13:24:59.899	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper BUY @ 117791.24, TP 117791.34, SL 117791.19
+0	13:24:59.959	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	14:04:59.906	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper SELL @ 117798.95, TP 117798.85, SL 117799.00
+0	14:09:59.893	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	14:14:59.936	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	14:19:59.936	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	14:25:00.263	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	14:29:59.882	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper BUY @ 117904.83, TP 117904.93, SL 117904.78
+0	15:19:59.848	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper SELL @ 117767.05, TP 117766.95, SL 117767.10
+2	15:25:00.179	Madum Scalper EA V6 With SL BTCUSDm,M5: open #790735705 sell stop 1.00 BTCUSDm at 117736.95 sl: 117746.95 tp: 117706.95 ok
+0	15:25:00.179	Madum Scalper EA V6 With SL BTCUSDm,M5: ? SELL STOP order placed at 117736.95
+0	16:04:59.889	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper BUY @ 117835.03, TP 117835.13, SL 117834.98
+0	16:04:59.942	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	16:25:03.165	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper SELL @ 117774.12, TP 117774.02, SL 117774.17
+0	16:29:59.858	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	16:34:59.903	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal SELL STOP: Error 130
+0	18:09:59.807	Big Profit Scalper BTCUSDm,M5: Alert: BTCUSDm, M5: SuperProfitScalper BUY @ 117838.61, TP 117838.71, SL 117838.56
+0	18:09:59.866	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	19:32:06.815	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 1
+0	19:32:06.838	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: removed
+0	19:32:06.861	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	19:32:08.001	Agresive Scalper BTCUSDm,M5 inputs: LotSize=0.1; Slippage=3; MagicNumber=12345; 
+0	19:32:08.016	Agresive Scalper BTCUSDm,M5: initialized
+0	19:32:08.145	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+2	19:32:08.420	Agresive Scalper BTCUSDm,M5: open #790758076 buy stop 0.10 BTCUSDm at 118108.15 ok
+0	19:32:08.420	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-2 di 118108.15
+2	19:32:08.669	Agresive Scalper BTCUSDm,M5: open #790758077 buy stop 0.10 BTCUSDm at 118123.79 ok
+0	19:32:08.669	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-3 di 118123.79
+2	19:32:08.931	Agresive Scalper BTCUSDm,M5: open #790758078 buy stop 0.10 BTCUSDm at 118139.42 ok
+0	19:32:08.931	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-4 di 118139.42
+0	19:32:08.931	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	19:32:09.226	Agresive Scalper BTCUSDm,M5: open #790758079 buy 0.10 BTCUSDm at 118104.31 ok
+0	19:32:09.226	Agresive Scalper BTCUSDm,M5: ? Averaging BUY @ 118104.37
+0	19:34:59.729	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	19:39:59.920	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	19:44:59.734	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	19:44:59.734	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	19:44:59.883	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	19:45:00.130	Agresive Scalper BTCUSDm,M5: open #790759483 buy stop 0.10 BTCUSDm at 118112.07 ok
+0	19:45:00.130	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-4 di 118112.07
+0	19:45:00.130	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	19:45:00.240	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 134
+0	19:49:59.827	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	19:49:59.827	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	19:50:00.077	Agresive Scalper BTCUSDm,M5: open #790760122 buy stop 0.10 BTCUSDm at 118121.95 ok
+0	19:50:00.077	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-3 di 118121.95
+2	19:50:00.369	Agresive Scalper BTCUSDm,M5: open #790760146 buy stop 0.10 BTCUSDm at 118138.54 ok
+0	19:50:00.369	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-4 di 118138.54
+0	19:50:00.369	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	19:50:00.478	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 134
+0	19:52:11.814	Agresive Scalper BTCUSDm,M5: uninit reason 1
+0	19:52:11.831	Expert Agresive Scalper BTCUSDm,M5: removed
+0	19:52:11.859	Expert Very Agresive Madum Scalper BTCUSDm,M5: loaded successfully
+0	19:52:19.593	Very Agresive Madum Scalper BTCUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=1500; OnlyOncePerCandle=true; MultiOrder=false; BreakEvenPips=300; TrailingStartPips=400; TrailingStepPips=50; MagicNumber=111111; StopLossPips=1000; 
+0	19:52:19.618	Very Agresive Madum Scalper BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	19:52:19.618	Very Agresive Madum Scalper BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	19:52:19.642	Big Profit Scalper BTCUSDm,M5: cannot set timer (1)
+0	19:52:19.690	Very Agresive Madum Scalper BTCUSDm,M5: initialized
+0	19:52:38.478	Very Agresive Madum Scalper BTCUSDm,M5: uninit reason 1
+0	19:52:38.497	Expert Very Agresive Madum Scalper BTCUSDm,M5: removed
+0	19:52:38.509	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	19:52:39.800	Agresive Scalper BTCUSDm,M5 inputs: LotSize=0.1; Slippage=3; MagicNumber=12345; 
+0	19:52:39.816	Agresive Scalper BTCUSDm,M5: initialized
+0	19:52:39.850	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	19:52:39.850	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	19:52:39.850	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	19:52:39.850	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	19:52:39.850	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	19:52:40.157	Agresive Scalper BTCUSDm,M5: open #790762302 buy 0.10 BTCUSDm at 118401.28 ok
+0	19:52:40.157	Agresive Scalper BTCUSDm,M5: ? Averaging BUY @ 118401.59
+0	19:54:59.770	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	19:54:59.770	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	19:54:59.770	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	19:54:59.770	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	19:54:59.770	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+2	19:55:00.088	Agresive Scalper BTCUSDm,M5: open #790763862 buy 0.10 BTCUSDm at 118465.73 ok
+0	19:55:00.088	Agresive Scalper BTCUSDm,M5: ? Averaging BUY @ 118470.35
+0	19:57:04.955	Agresive Scalper BTCUSDm,M5: uninit reason 2
+0	19:57:04.958	Expert Agresive Scalper BTCUSDm,M5: removed
+0	19:57:04.968	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	19:57:04.986	Agresive Scalper BTCUSDm,M5: initialized
+0	19:57:04.992	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	19:57:04.992	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	19:57:04.992	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	19:57:04.992	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	19:57:04.992	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	19:57:05.095	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 134
+0	19:57:42.481	Agresive Scalper BTCUSDm,M5: uninit reason 2
+0	19:57:42.483	Expert Agresive Scalper BTCUSDm,M5: removed
+0	19:57:42.493	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	19:57:42.508	Agresive Scalper BTCUSDm,M5: initialized
+0	19:57:42.515	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	19:57:42.515	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	19:57:42.515	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	19:57:42.515	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	19:57:42.515	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	19:57:42.614	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 134
+0	19:58:39.472	Agresive Scalper BTCUSDm,M5: uninit reason 2
+0	19:58:39.474	Expert Agresive Scalper BTCUSDm,M5: removed
+0	19:58:39.485	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	19:58:39.503	Agresive Scalper BTCUSDm,M5: initialized
+0	19:58:39.718	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	19:58:39.718	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	19:58:39.718	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	19:58:39.718	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	19:58:39.718	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Lakukan averaging BUY.
+0	19:58:39.718	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 134
+0	19:59:59.682	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:00:05.478	Agresive Scalper BTCUSDm,M5: uninit reason 2
+0	20:00:05.481	Expert Agresive Scalper BTCUSDm,M5: removed
+0	20:00:05.491	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	20:00:05.510	Agresive Scalper BTCUSDm,M5: initialized
+0	20:00:05.602	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:01:43.694	Agresive Scalper BTCUSDm,M5: uninit reason 2
+0	20:01:43.696	Expert Agresive Scalper BTCUSDm,M5: removed
+0	20:01:43.710	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	20:01:43.723	Agresive Scalper BTCUSDm,M5: initialized
+0	20:01:43.794	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:03:28.736	Agresive Scalper BTCUSDm,M5: uninit reason 2
+0	20:03:28.738	Expert Agresive Scalper BTCUSDm,M5: removed
+0	20:03:28.751	Expert Agresive Scalper BTCUSDm,M5: loaded successfully
+0	20:03:28.770	Agresive Scalper BTCUSDm,M5: initialized
+0	20:03:28.777	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:04:59.755	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:06:16.429	Agresive Scalper BTCUSDm,M5: uninit reason 3
+0	20:06:16.435	Big Profit Scalper BTCUSDm,M5: uninit reason 3
+0	20:06:16.442	Big Profit Scalper BTCUSDm,M1: initialized
+0	20:06:16.577	Agresive Scalper BTCUSDm,M1: initialized
+0	20:06:16.577	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:06:20.149	Agresive Scalper BTCUSDm,M1: uninit reason 1
+0	20:06:20.165	Expert Agresive Scalper BTCUSDm,M1: removed
+0	20:06:20.176	Expert Agresive Scalper BTCUSDm,M1: loaded successfully
+0	20:06:23.680	Agresive Scalper BTCUSDm,M1 inputs: LotSize=0.1; Multiplier=2.0; Slippage=3; MagicNumber=12345; 
+0	20:06:23.702	Agresive Scalper BTCUSDm,M1: initialized
+0	20:06:23.707	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:06:59.722	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:06:59.722	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	20:06:59.722	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	20:06:59.722	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	20:06:59.722	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Lakukan averaging BUY dengan lot: 0.2
+0	20:06:59.839	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	20:07:59.716	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:08:24.334	Agresive Scalper BTCUSDm,M1: uninit reason 2
+0	20:08:24.337	Expert Agresive Scalper BTCUSDm,M1: removed
+0	20:08:24.349	Expert Agresive Scalper BTCUSDm,M1: loaded successfully
+0	20:08:24.366	Agresive Scalper BTCUSDm,M1: initialized
+0	20:08:24.430	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:08:59.681	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+2	20:08:59.908	Agresive Scalper BTCUSDm,M1: open #790767515 buy stop 0.10 BTCUSDm at 118277.86 tp: 118280.86 ok
+0	20:08:59.908	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-2 di 118277.86 TP: 118280.86
+2	20:09:00.154	Agresive Scalper BTCUSDm,M1: open #790767520 buy stop 0.10 BTCUSDm at 118295.53 tp: 118298.53 ok
+0	20:09:00.154	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 118295.53 TP: 118298.53
+2	20:09:00.415	Agresive Scalper BTCUSDm,M1: open #790767521 buy stop 0.10 BTCUSDm at 118313.19 tp: 118316.19 ok
+0	20:09:00.415	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 118313.19 TP: 118316.19
+0	20:09:00.415	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:09:00.801	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	20:10:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:10:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	20:10:00.304	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	20:10:01.040	Agresive Scalper BTCUSDm,M1: open #790767588 buy stop 0.10 BTCUSDm at 118325.14 tp: 118328.14 ok
+0	20:10:01.040	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 118325.14 TP: 118328.14
+0	20:10:01.040	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:10:01.429	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	20:10:16.957	Agresive Scalper BTCUSDm,M1: uninit reason 2
+0	20:10:16.959	Expert Agresive Scalper BTCUSDm,M1: removed
+0	20:10:16.969	Expert Agresive Scalper BTCUSDm,M1: loaded successfully
+0	20:10:16.990	Agresive Scalper BTCUSDm,M1: initialized
+0	20:10:17.054	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:10:17.054	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	20:10:17.054	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	20:10:17.303	Agresive Scalper BTCUSDm,M1: open #790767610 buy stop 0.10 BTCUSDm at 118325.40 tp: 118328.40 ok
+0	20:10:17.303	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 118325.4 TP: 118328.4
+0	20:10:17.303	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:10:17.411	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	20:10:59.716	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:10:59.716	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	20:10:59.716	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+2	20:10:59.986	Agresive Scalper BTCUSDm,M1: open #790767742 buy stop 0.10 BTCUSDm at 118363.89 tp: 118366.89 ok
+0	20:10:59.986	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 118363.89 TP: 118366.89
+0	20:10:59.986	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:11:00.094	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	20:11:59.775	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:12:59.842	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:13:59.794	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:13:59.794	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	20:14:00.047	Agresive Scalper BTCUSDm,M1: open #790768519 buy stop 0.10 BTCUSDm at 118192.54 tp: 118195.54 ok
+0	20:14:00.047	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-3 di 118192.54 TP: 118195.54
+2	20:14:00.293	Agresive Scalper BTCUSDm,M1: open #790768530 buy stop 0.10 BTCUSDm at 118211.60 tp: 118214.60 ok
+0	20:14:00.293	Agresive Scalper BTCUSDm,M1: ? BUYSTOP ke-4 di 118211.6 TP: 118214.6
+0	20:14:00.293	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:14:00.401	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	20:14:59.875	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:15:59.831	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:15:59.831	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	20:15:59.831	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	20:15:59.831	Agresive Scalper BTCUSDm,M1: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	20:15:59.831	Agresive Scalper BTCUSDm,M1: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:15:59.929	Agresive Scalper BTCUSDm,M1: ? Gagal averaging BUY. Error: 134
+0	20:16:59.657	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:17:59.772	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:18:59.790	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:19:59.922	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:20:59.796	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:21:59.805	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:22:59.771	Big Profit Scalper BTCUSDm,M1: Alert: BTCUSDm, M1: SuperProfitScalper BUY @ 118259.87, TP 118259.97, SL 118259.82
+0	20:22:59.776	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:23:13.667	Agresive Scalper BTCUSDm,M1: uninit reason 2
+0	20:23:13.669	Expert Agresive Scalper BTCUSDm,M1: removed
+0	20:23:13.680	Expert Agresive Scalper BTCUSDm,M1: loaded successfully
+0	20:23:13.697	Agresive Scalper BTCUSDm,M1: initialized
+0	20:23:13.717	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:23:59.846	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:24:59.675	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:25:59.877	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:26:59.769	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:27:59.747	Agresive Scalper BTCUSDm,M1: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:28:59.719	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:29:59.879	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:30:59.779	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:31:25.338	Big Profit Scalper BTCUSDm,M1: uninit reason 1
+0	20:31:25.341	Custom indicator Big Profit Scalper BTCUSDm,M1: removed
+0	20:31:59.672	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:32:59.745	Agresive Scalper BTCUSDm,M1: ?? Harga tidak di atas Kumo. Skip entry.
+0	20:33:02.483	Agresive Scalper BTCUSDm,M1: uninit reason 3
+0	20:33:02.559	Agresive Scalper BTCUSDm,M5: initialized
+0	20:33:02.559	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:35:00.210	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:35:00.210	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	20:35:00.210	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	20:35:00.210	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	20:35:00.210	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:35:00.300	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	20:39:59.657	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:39:59.657	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	20:39:59.969	Agresive Scalper BTCUSDm,M5: open #790772837 buy stop 0.10 BTCUSDm at 118548.11 sl: 118539.11 tp: 118551.11 ok
+0	20:39:59.969	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-3 di 118548.11 SL: 118539.11 TP: 118551.11
+2	20:40:00.202	Agresive Scalper BTCUSDm,M5: open #790772869 buy stop 0.10 BTCUSDm at 118573.21 sl: 118564.21 tp: 118576.21 ok
+0	20:40:00.202	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-4 di 118573.21 SL: 118564.21 TP: 118576.21
+0	20:40:00.202	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:40:00.296	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	20:44:59.687	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+2	20:44:59.963	Agresive Scalper BTCUSDm,M5: open #790773832 buy stop 0.10 BTCUSDm at 118555.84 sl: 118546.84 tp: 118558.84 ok
+0	20:44:59.963	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-2 di 118555.84 SL: 118546.84 TP: 118558.84
+2	20:45:00.224	Agresive Scalper BTCUSDm,M5: open #790773853 buy stop 0.10 BTCUSDm at 118581.16 sl: 118572.16 tp: 118584.16 ok
+0	20:45:00.224	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-3 di 118581.16 SL: 118572.16 TP: 118584.16
+2	20:45:00.469	Agresive Scalper BTCUSDm,M5: open #790773858 buy stop 0.10 BTCUSDm at 118606.49 sl: 118597.49 tp: 118609.49 ok
+0	20:45:00.469	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-4 di 118606.49 SL: 118597.49 TP: 118609.49
+0	20:45:00.469	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:45:00.576	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	20:49:59.916	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:49:59.916	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	20:49:59.916	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	20:49:59.916	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	20:49:59.916	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	20:50:00.036	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	20:54:59.670	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	20:59:59.720	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	20:59:59.720	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	20:59:59.979	Agresive Scalper BTCUSDm,M5: open #790776880 buy stop 0.10 BTCUSDm at 118557.75 sl: 118548.75 tp: 118560.75 ok
+0	20:59:59.979	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-3 di 118557.75 SL: 118548.75 TP: 118560.75
+2	21:00:00.244	Agresive Scalper BTCUSDm,M5: open #790776917 buy stop 0.10 BTCUSDm at 118585.30 sl: 118576.30 tp: 118588.30 ok
+0	21:00:00.244	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-4 di 118585.3 SL: 118576.3 TP: 118588.3
+0	21:00:00.244	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	21:00:00.353	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	21:05:00.176	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	21:10:00.259	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	21:10:00.259	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	21:10:00.259	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	21:10:00.259	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	21:10:00.259	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	21:10:00.349	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	21:14:59.647	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	21:14:59.647	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+2	21:14:59.889	Agresive Scalper BTCUSDm,M5: open #790779674 buy stop 0.10 BTCUSDm at 118593.66 sl: 118584.66 tp: 118596.66 ok
+0	21:14:59.889	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-3 di 118593.66 SL: 118584.66 TP: 118596.66
+2	21:15:00.139	Agresive Scalper BTCUSDm,M5: open #790779712 buy stop 0.10 BTCUSDm at 118623.01 sl: 118614.01 tp: 118626.01 ok
+0	21:15:00.139	Agresive Scalper BTCUSDm,M5: ? BUYSTOP ke-4 di 118623.01 SL: 118614.01 TP: 118626.01
+0	21:15:00.139	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	21:15:00.263	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	21:19:59.696	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-1 Error: 130
+0	21:19:59.696	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-2 Error: 130
+0	21:19:59.696	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-3 Error: 130
+0	21:19:59.696	Agresive Scalper BTCUSDm,M5: ? Gagal pasang BUYSTOP ke-4 Error: 130
+0	21:19:59.696	Agresive Scalper BTCUSDm,M5: ?? Floating Loss terdeteksi. Averaging BUY dengan lot: 0.2
+0	21:19:59.799	Agresive Scalper BTCUSDm,M5: ? Gagal averaging BUY. Error: 130
+0	21:24:59.658	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	21:29:59.703	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	21:35:00.087	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	21:39:59.697	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	21:44:59.734	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	21:49:59.848	Agresive Scalper BTCUSDm,M5: ? Candle sebelumnya bukan bullish. Tidak entry.
+0	21:50:47.428	Agresive Scalper BTCUSDm,M5: uninit reason 1
+0	21:50:47.442	Expert Agresive Scalper BTCUSDm,M5: removed
+0	21:50:47.459	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: loaded successfully
+0	21:52:21.659	Madum Scalper EA V6 With SL BTCUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=1500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=300; TrailingStartPips=400; TrailingStepPips=50; MagicNumber=111111; StopLossPips=1000; 
+0	21:52:21.681	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	21:52:21.681	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	21:52:21.707	Big Profit Scalper BTCUSDm,M5: cannot set timer (1)
+0	21:52:21.757	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	21:52:30.118	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 3
+0	21:52:30.120	Madum Scalper EA V6 With SL BTCUSDm,M15: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	21:52:30.120	Madum Scalper EA V6 With SL BTCUSDm,M15: ?? StopsLevel broker: 0.0 point(s)
+1	21:52:30.147	Big Profit Scalper BTCUSDm,M15: cannot set timer (1)
+0	21:52:30.147	Madum Scalper EA V6 With SL BTCUSDm,M15: initialized
+0	21:52:30.988	Madum Scalper EA V6 With SL BTCUSDm,M15: uninit reason 3
+0	21:52:30.998	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	21:52:30.998	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	21:52:31.044	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	21:52:40.939	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 1
+0	21:52:40.963	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: removed
+0	21:52:40.976	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: loaded successfully
+0	21:52:47.117	Madum Scalper EA V6 With SL BTCUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.01; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	21:52:47.139	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	21:52:47.139	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	21:52:47.163	Big Profit Scalper BTCUSDm,M5: cannot set timer (1)
+0	21:52:47.215	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	21:53:00.875	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 5
+0	21:53:00.886	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	21:53:00.886	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	21:53:00.886	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	21:53:00.913	Madum Scalper EA V6 With SL BTCUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	21:54:59.676	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	21:59:59.688	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+2	22:04:59.951	Madum Scalper EA V6 With SL BTCUSDm,M5: open #790798066 sell stop 0.10 BTCUSDm at 118647.33 sl: 118677.33 tp: 118597.33 ok
+0	22:04:59.951	Madum Scalper EA V6 With SL BTCUSDm,M5: ? SELL STOP order placed at 118647.33
+2	22:05:11.349	Madum Scalper EA V6 With SL BTCUSDm,M5: modify #790798066 sell 0.10 BTCUSDm at 118647.33 sl: 118647.33 tp: 118597.33 ok
+2	22:05:11.611	Madum Scalper EA V6 With SL BTCUSDm,M5: modify #790798066 sell 0.10 BTCUSDm at 118647.33 sl: 118621.59 tp: 118597.33 ok
+2	22:05:11.908	Madum Scalper EA V6 With SL BTCUSDm,M5: modify #790798066 sell 0.10 BTCUSDm at 118647.33 sl: 118620.54 tp: 118597.33 ok
+0	22:14:59.709	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+2	22:20:00.058	Madum Scalper EA V6 With SL BTCUSDm,M5: open #790802102 buy stop 0.10 BTCUSDm at 118982.21 sl: 118952.21 tp: 119032.21 ok
+0	22:20:00.058	Madum Scalper EA V6 With SL BTCUSDm,M5: ? BUY STOP order placed at 118982.21
+0	22:43:54.172	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 9
+0	22:43:54.660	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: removed
+0	22:43:57.561	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: loaded successfully
+0	22:43:57.561	Madum Scalper EA V6 With SL BTCUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	22:43:59.412	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	22:43:59.412	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	22:43:59.439	Big Profit Scalper BTCUSDm,M5: cannot set timer (1)
+0	22:43:59.497	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	22:44:59.665	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal SELL STOP: Error 130
+0	23:24:59.783	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	23:29:59.690	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	23:34:59.865	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.

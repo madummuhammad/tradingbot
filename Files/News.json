@@ -1,0 +1,51 @@
+[
+  {
+    "date": "2025.07.01",
+    "time": "20:30",
+    "currency": "USD",
+    "event": "Fed Chair Powell Speaks",
+    "impact": "High"
+  },
+  {
+    "date": "2025.07.01",
+    "time": "21:00",
+    "currency": "USD",
+    "event": "ISM Manufacturing PMI (Jun)",
+    "impact": "High"
+  },
+  {
+    "date": "2025.07.01",
+    "time": "21:00",
+    "currency": "USD",
+    "event": "JOLTS Job Openings (May)",
+    "impact": "High"
+  },
+  {
+    "date": "2025.07.03",
+    "time": "19:30",
+    "currency": "USD",
+    "event": "Nonfarm Payrolls (Jun)",
+    "impact": "High"
+  },
+  {
+    "date": "2025.07.03",
+    "time": "19:30",
+    "currency": "USD",
+    "event": "Unemployment Rate (Jun)",
+    "impact": "High"
+  },
+  {
+    "date": "2025.07.03",
+    "time": "21:00",
+    "currency": "USD",
+    "event": "ISM Non-Manufacturing PMI (Jun)",
+    "impact": "High"
+  },
+  {
+    "date": "2025.07.05",
+    "time": "17:00",
+    "currency": "USD",
+    "event": "OPEC Meeting",
+    "impact": "High"
+  }
+]

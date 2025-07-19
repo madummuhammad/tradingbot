@@ -1,0 +1,508 @@
+0	00:23:49.616	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	00:23:59.066	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1300; TrailingStartPips=600; TrailingStepPips=50; MagicNumber=111111; StopLossPips=2500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	00:23:59.093	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	00:23:59.094	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	00:23:59.120	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	00:23:59.190	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	00:40:00.375	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3337.252, TP 3337.152, SL 3337.302
+2	00:45:00.434	Madum Scalper EA V6 With SL XAUUSDm,M5: open #797263158 sell stop 0.10 XAUUSDm at 3332.773 sl: 3335.273 tp: 3328.273 ok
+0	00:45:00.434	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3332.773
+0	01:40:00.135	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3337.909, TP 3338.009, SL 3337.859
+2	01:40:00.444	Madum Scalper EA V6 With SL XAUUSDm,M5: open #797298706 buy stop 0.10 XAUUSDm at 3342.238 sl: 3339.738 tp: 3346.738 ok
+0	01:40:00.444	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3342.238
+0	03:15:00.075	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3338.968, TP 3338.868, SL 3339.018
+0	03:20:11.457	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+2	03:25:01.055	Madum Scalper EA V6 With SL XAUUSDm,M5: open #797347276 sell stop 0.10 XAUUSDm at 3334.800 sl: 3337.300 tp: 3330.300 ok
+0	03:25:01.055	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3334.8
+0	05:05:00.385	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3341.641, TP 3341.741, SL 3341.591
+2	05:05:00.825	Madum Scalper EA V6 With SL XAUUSDm,M5: open #797378596 buy stop 0.10 XAUUSDm at 3345.427 sl: 3342.927 tp: 3349.927 ok
+0	05:05:00.825	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3345.427
+2	05:37:11.767	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797298706 buy 0.10 XAUUSDm at 3342.238 sl: 3342.809 tp: 3346.738 ok
+2	05:37:13.768	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797298706 buy 0.10 XAUUSDm at 3342.238 sl: 3342.835 tp: 3346.738 ok
+2	05:37:13.966	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797298706 buy 0.10 XAUUSDm at 3342.238 sl: 3342.901 tp: 3346.738 ok
+2	05:37:14.242	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797298706 buy 0.10 XAUUSDm at 3342.238 sl: 3343.091 tp: 3346.738 ok
+0	06:45:00.319	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3341.066, TP 3340.966, SL 3341.116
+0	06:50:00.575	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+2	06:55:00.975	Madum Scalper EA V6 With SL XAUUSDm,M5: open #797442789 sell stop 0.10 XAUUSDm at 3337.032 sl: 3339.532 tp: 3332.532 ok
+0	06:55:00.975	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3337.032
+0	07:55:31.456	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 9
+0	07:55:31.462	Madum Indicator XAUUSDm,M5: uninit reason 9
+0	07:55:31.463	Madum Indicator XAUUSDm,M5: uninit reason 9
+0	07:55:31.463	Madum Indicator XAUUSDm,M5: uninit reason 9
+0	07:55:31.463	Madum Indicator XAUUSDm,M5: uninit reason 9
+0	07:55:31.463	Madum Indicator XAUUSDm,M5: uninit reason 9
+0	07:55:31.463	Madum Indicator XAUUSDm,M5: uninit reason 9
+0	07:55:31.463	Big Profit Scalper XAUUSDm,M5: uninit reason 9
+0	07:55:31.536	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	07:55:31.539	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	07:55:31.542	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	07:55:31.544	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	07:55:31.547	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	07:55:31.548	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	07:55:31.550	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	07:55:31.552	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	09:23:02.133	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	09:23:02.154	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	09:23:02.173	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	09:23:02.192	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	09:23:02.212	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	09:23:02.232	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	09:23:02.257	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	09:23:02.277	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	09:23:02.278	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1300; TrailingStartPips=600; TrailingStepPips=50; MagicNumber=111111; StopLossPips=2500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	09:23:02.333	Madum Indicator XAUUSDm,M5: initialized
+0	09:23:02.360	Madum Indicator XAUUSDm,M5: initialized
+0	09:23:02.387	Madum Indicator XAUUSDm,M5: initialized
+0	09:23:02.414	Madum Indicator XAUUSDm,M5: initialized
+0	09:23:02.443	Madum Indicator XAUUSDm,M5: initialized
+0	09:23:02.469	Madum Indicator XAUUSDm,M5: initialized
+0	09:23:02.506	Big Profit Scalper XAUUSDm,M5: initialized
+1	09:23:02.514	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	09:23:02.522	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	09:23:02.528	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	09:23:02.535	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	09:23:02.545	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	09:23:02.552	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	09:23:05.579	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	09:23:05.580	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	09:23:05.631	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	09:23:05.749	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	09:39:59.877	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3340.673, TP 3340.573, SL 3340.723
+2	09:45:00.913	Madum Scalper EA V6 With SL XAUUSDm,M5: open #797584695 sell stop 0.10 XAUUSDm at 3336.174 sl: 3338.674 tp: 3331.674 ok
+0	09:45:00.913	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3336.174
+0	10:02:32.883	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 2
+0	10:02:32.903	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	10:02:32.922	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	10:02:32.964	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	10:02:32.964	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	10:02:33.019	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	10:02:33.157	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	10:04:12.718	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 2
+0	10:04:12.731	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	10:04:12.755	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	10:04:12.795	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	10:04:12.795	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	10:04:12.844	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	10:04:12.947	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	10:05:06.743	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 2
+0	10:05:06.754	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	10:05:06.775	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	10:05:06.825	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	10:05:06.825	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	10:05:06.879	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	10:05:06.990	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	10:06:38.538	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 2
+0	10:06:38.550	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	10:06:38.569	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	10:06:38.615	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	10:06:38.615	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	10:06:38.668	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	10:06:38.794	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+2	10:23:45.875	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797584695 sell 0.10 XAUUSDm at 3336.174 sl: 3335.482 tp: 3331.674 ok
+2	10:23:46.125	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797584695 sell 0.10 XAUUSDm at 3336.174 sl: 3335.392 tp: 3331.674 ok
+2	10:26:02.306	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797347276 sell 0.10 XAUUSDm at 3335.724 sl: 3335.159 tp: 3331.224 ok
+2	10:26:02.509	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797347276 sell 0.10 XAUUSDm at 3335.724 sl: 3335.125 tp: 3331.224 ok
+0	11:25:26.677	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 1
+0	11:25:27.709	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	11:25:56.782	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:25:56.788	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:25:56.790	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:25:56.791	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:25:56.791	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:25:56.791	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:25:56.791	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	11:25:56.797	Madum Indicator XAUUSDm,M1: initialized
+0	11:25:56.797	Madum Indicator XAUUSDm,M1: initialized
+0	11:25:56.798	Madum Indicator XAUUSDm,M1: initialized
+0	11:25:56.799	Madum Indicator XAUUSDm,M1: initialized
+0	11:25:56.800	Madum Indicator XAUUSDm,M1: initialized
+0	11:25:56.800	Madum Indicator XAUUSDm,M1: initialized
+0	11:25:56.801	Big Profit Scalper XAUUSDm,M1: initialized
+1	11:25:56.810	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:25:56.813	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:25:56.816	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:25:56.818	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:25:56.821	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:25:56.825	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+0	11:29:00.227	Big Profit Scalper XAUUSDm,M1: Alert: XAUUSDm, M1: SuperProfitScalper SELL @ 3334.671, TP 3334.571, SL 3334.721
+0	11:31:56.550	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:31:56.550	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:31:56.551	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:31:56.551	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:31:56.551	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:31:56.551	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:31:56.552	Big Profit Scalper XAUUSDm,M1: uninit reason 3
+0	11:31:56.554	Madum Indicator XAUUSDm,M5: initialized
+0	11:31:56.554	Madum Indicator XAUUSDm,M5: initialized
+0	11:31:56.554	Madum Indicator XAUUSDm,M5: initialized
+0	11:31:56.555	Madum Indicator XAUUSDm,M5: initialized
+0	11:31:56.555	Madum Indicator XAUUSDm,M5: initialized
+0	11:31:56.555	Madum Indicator XAUUSDm,M5: initialized
+0	11:31:56.555	Big Profit Scalper XAUUSDm,M5: initialized
+1	11:31:56.560	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:31:56.563	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:31:56.566	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:31:56.570	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:31:56.573	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:31:56.575	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	11:45:43.092	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:45:43.092	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:45:43.092	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:45:43.092	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:45:43.092	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:45:43.092	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:45:43.094	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	11:45:43.095	Madum Indicator XAUUSDm,M15: initialized
+0	11:45:43.096	Madum Indicator XAUUSDm,M15: initialized
+0	11:45:43.096	Madum Indicator XAUUSDm,M15: initialized
+0	11:45:43.097	Madum Indicator XAUUSDm,M15: initialized
+0	11:45:43.097	Madum Indicator XAUUSDm,M15: initialized
+0	11:45:43.098	Madum Indicator XAUUSDm,M15: initialized
+0	11:45:43.098	Big Profit Scalper XAUUSDm,M15: initialized
+1	11:45:43.104	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:45:43.106	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:45:43.108	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:45:43.110	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:45:43.112	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:45:43.115	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	11:46:31.901	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	11:46:31.901	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	11:46:31.901	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	11:46:31.901	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	11:46:31.902	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	11:46:31.902	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	11:46:31.902	Big Profit Scalper XAUUSDm,M15: uninit reason 3
+0	11:46:31.906	Madum Indicator XAUUSDm,M5: initialized
+0	11:46:31.906	Madum Indicator XAUUSDm,M5: initialized
+0	11:46:31.906	Madum Indicator XAUUSDm,M5: initialized
+0	11:46:31.906	Madum Indicator XAUUSDm,M5: initialized
+0	11:46:31.906	Madum Indicator XAUUSDm,M5: initialized
+0	11:46:31.906	Madum Indicator XAUUSDm,M5: initialized
+0	11:46:31.907	Big Profit Scalper XAUUSDm,M5: initialized
+1	11:46:31.916	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:46:31.920	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:46:31.923	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:46:31.925	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:46:31.929	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:46:31.931	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	11:49:06.295	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:06.295	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:06.295	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:06.295	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:06.296	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:06.296	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:06.296	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	11:49:06.298	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:06.298	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:06.298	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:06.298	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:06.298	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:06.299	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:06.299	Big Profit Scalper XAUUSDm,M1: initialized
+1	11:49:06.304	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:06.307	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:06.310	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:06.312	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:06.315	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:06.318	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+0	11:49:08.443	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:49:08.444	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:49:08.444	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:49:08.444	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:49:08.444	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:49:08.445	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	11:49:08.445	Big Profit Scalper XAUUSDm,M1: uninit reason 3
+0	11:49:08.447	Madum Indicator XAUUSDm,M5: initialized
+0	11:49:08.447	Madum Indicator XAUUSDm,M5: initialized
+0	11:49:08.447	Madum Indicator XAUUSDm,M5: initialized
+0	11:49:08.447	Madum Indicator XAUUSDm,M5: initialized
+0	11:49:08.448	Madum Indicator XAUUSDm,M5: initialized
+0	11:49:08.448	Madum Indicator XAUUSDm,M5: initialized
+0	11:49:08.448	Big Profit Scalper XAUUSDm,M5: initialized
+1	11:49:08.453	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:08.457	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:08.459	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:08.463	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:08.465	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:08.468	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	11:49:15.332	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:15.332	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:15.332	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:15.333	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:15.333	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:15.333	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	11:49:15.333	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	11:49:15.335	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:15.335	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:15.335	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:15.335	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:15.336	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:15.336	Madum Indicator XAUUSDm,M1: initialized
+0	11:49:15.336	Big Profit Scalper XAUUSDm,M1: initialized
+1	11:49:15.341	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:15.344	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:15.347	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:15.350	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:15.352	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	11:49:15.355	Madum Indicator XAUUSDm,M1: array out of range in 'Madum Indicator.mq4' (57,31)
+0	12:00:49.836	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	12:00:49.836	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	12:00:49.836	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	12:00:49.836	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	12:00:49.836	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	12:00:49.836	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	12:00:49.837	Big Profit Scalper XAUUSDm,M1: uninit reason 3
+0	12:00:49.839	Madum Indicator XAUUSDm,M5: initialized
+0	12:00:49.840	Madum Indicator XAUUSDm,M5: initialized
+0	12:00:49.840	Madum Indicator XAUUSDm,M5: initialized
+0	12:00:49.841	Madum Indicator XAUUSDm,M5: initialized
+0	12:00:49.841	Madum Indicator XAUUSDm,M5: initialized
+0	12:00:49.842	Madum Indicator XAUUSDm,M5: initialized
+0	12:00:49.843	Big Profit Scalper XAUUSDm,M5: initialized
+1	12:00:49.850	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	12:00:49.854	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	12:00:49.857	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	12:00:49.861	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	12:00:49.864	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	12:00:49.867	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	12:35:00.887	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3335.572, TP 3335.472, SL 3335.622
+0	13:20:00.438	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3337.609, TP 3337.709, SL 3337.559
+0	13:20:45.556	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	13:20:45.556	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	13:20:45.557	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	13:20:45.557	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	13:20:45.557	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	13:20:45.557	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	13:20:45.557	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	13:20:45.579	Madum Indicator XAUUSDm,H1: initialized
+0	13:20:45.579	Madum Indicator XAUUSDm,H1: initialized
+0	13:20:45.580	Madum Indicator XAUUSDm,H1: initialized
+0	13:20:45.580	Madum Indicator XAUUSDm,H1: initialized
+0	13:20:45.581	Madum Indicator XAUUSDm,H1: initialized
+0	13:20:45.581	Madum Indicator XAUUSDm,H1: initialized
+0	13:20:45.581	Big Profit Scalper XAUUSDm,H1: initialized
+1	13:20:45.587	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:45.589	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:45.591	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:45.592	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:45.593	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:45.594	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+0	13:20:57.916	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	13:20:57.916	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	13:20:57.917	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	13:20:57.917	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	13:20:57.917	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	13:20:57.917	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	13:20:57.918	Big Profit Scalper XAUUSDm,H1: uninit reason 3
+0	13:20:57.923	Madum Indicator XAUUSDm,M5: initialized
+0	13:20:57.923	Madum Indicator XAUUSDm,M5: initialized
+0	13:20:57.923	Madum Indicator XAUUSDm,M5: initialized
+0	13:20:57.924	Madum Indicator XAUUSDm,M5: initialized
+0	13:20:57.924	Madum Indicator XAUUSDm,M5: initialized
+0	13:20:57.924	Madum Indicator XAUUSDm,M5: initialized
+0	13:20:57.924	Big Profit Scalper XAUUSDm,M5: initialized
+1	13:20:57.929	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:57.933	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:57.936	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:57.939	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:57.941	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	13:20:57.944	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	14:07:35.016	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	14:07:35.016	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	14:07:35.016	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	14:07:35.016	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	14:07:35.017	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	14:07:35.017	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	14:07:35.017	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	14:07:35.019	Madum Indicator XAUUSDm,M15: initialized
+0	14:07:35.019	Madum Indicator XAUUSDm,M15: initialized
+0	14:07:35.020	Madum Indicator XAUUSDm,M15: initialized
+0	14:07:35.020	Madum Indicator XAUUSDm,M15: initialized
+0	14:07:35.020	Madum Indicator XAUUSDm,M15: initialized
+0	14:07:35.021	Madum Indicator XAUUSDm,M15: initialized
+0	14:07:35.021	Big Profit Scalper XAUUSDm,M15: initialized
+1	14:07:35.028	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:35.030	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:35.031	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:35.034	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:35.036	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:35.038	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	14:07:59.033	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	14:07:59.033	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	14:07:59.033	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	14:07:59.033	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	14:07:59.034	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	14:07:59.034	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	14:07:59.034	Big Profit Scalper XAUUSDm,M15: uninit reason 3
+0	14:07:59.053	Madum Indicator XAUUSDm,M30: initialized
+0	14:07:59.054	Madum Indicator XAUUSDm,M30: initialized
+0	14:07:59.054	Madum Indicator XAUUSDm,M30: initialized
+0	14:07:59.054	Madum Indicator XAUUSDm,M30: initialized
+0	14:07:59.054	Madum Indicator XAUUSDm,M30: initialized
+0	14:07:59.054	Madum Indicator XAUUSDm,M30: initialized
+0	14:07:59.055	Big Profit Scalper XAUUSDm,M30: initialized
+1	14:07:59.059	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.061	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.061	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.062	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.064	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.065	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (57,31)
+0	14:07:59.544	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	14:07:59.545	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	14:07:59.545	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	14:07:59.545	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	14:07:59.545	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	14:07:59.546	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	14:07:59.546	Big Profit Scalper XAUUSDm,M30: uninit reason 3
+0	14:07:59.546	Madum Indicator XAUUSDm,H1: initialized
+0	14:07:59.546	Madum Indicator XAUUSDm,H1: initialized
+0	14:07:59.547	Madum Indicator XAUUSDm,H1: initialized
+0	14:07:59.547	Madum Indicator XAUUSDm,H1: initialized
+0	14:07:59.547	Madum Indicator XAUUSDm,H1: initialized
+0	14:07:59.547	Madum Indicator XAUUSDm,H1: initialized
+0	14:07:59.548	Big Profit Scalper XAUUSDm,H1: initialized
+1	14:07:59.551	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.552	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.554	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.555	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.556	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:07:59.557	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (57,31)
+0	14:09:04.224	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	14:09:04.225	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	14:09:04.225	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	14:09:04.225	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	14:09:04.225	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	14:09:04.226	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	14:09:04.226	Big Profit Scalper XAUUSDm,H1: uninit reason 3
+0	14:09:04.230	Madum Indicator XAUUSDm,M5: initialized
+0	14:09:04.230	Madum Indicator XAUUSDm,M5: initialized
+0	14:09:04.230	Madum Indicator XAUUSDm,M5: initialized
+0	14:09:04.230	Madum Indicator XAUUSDm,M5: initialized
+0	14:09:04.230	Madum Indicator XAUUSDm,M5: initialized
+0	14:09:04.230	Madum Indicator XAUUSDm,M5: initialized
+0	14:09:04.231	Big Profit Scalper XAUUSDm,M5: initialized
+1	14:09:04.235	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:09:04.241	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:09:04.244	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:09:04.248	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:09:04.251	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	14:09:04.253	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	15:06:56.310	Custom indicator Heiken Ashi XAUUSDm,M5: loaded successfully
+0	15:06:57.707	Heiken Ashi XAUUSDm,M5: initialized
+0	15:07:02.275	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	15:07:02.282	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	15:07:03.129	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	15:07:03.131	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	15:07:04.065	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	15:07:04.068	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	15:07:05.480	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	15:07:05.484	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	15:07:06.753	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	15:07:06.756	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	15:07:08.001	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	15:07:08.005	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	15:07:09.281	Big Profit Scalper XAUUSDm,M5: uninit reason 1
+0	15:07:09.284	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	15:12:30.187	Heiken Ashi XAUUSDm,M5: uninit reason 3
+0	15:12:30.193	Heiken Ashi XAUUSDm,M1: initialized
+0	15:13:55.929	Heiken Ashi XAUUSDm,M1: uninit reason 3
+0	15:13:55.935	Heiken Ashi XAUUSDm,M5: initialized
+0	15:16:07.444	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	15:16:08.592	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:19:27.517	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	15:19:34.262	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	15:19:34.295	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:19:34.295	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	15:19:34.324	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	15:19:34.403	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	15:19:59.754	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3346.686, TP 3346.586, SL 3346.736
+0	15:19:59.757	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3346.686, TP 3346.586, SL 3346.736
+0	15:24:59.989	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	15:29:59.959	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	15:33:18.201	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 3
+0	15:33:18.216	Heiken Ashi XAUUSDm,M5: uninit reason 3
+0	15:33:18.216	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	15:33:18.224	Heiken Ashi XAUUSDm,H1: initialized
+0	15:33:18.225	Big Profit Scalper XAUUSDm,H1: initialized
+0	15:33:18.323	Madum Scalper EA V6 With SL XAUUSDm,H1: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:33:18.323	Madum Scalper EA V6 With SL XAUUSDm,H1: ?? StopsLevel broker: 0.0 point(s)
+1	15:33:18.350	Big Profit Scalper XAUUSDm,H1: cannot set timer (1)
+0	15:33:18.350	Madum Scalper EA V6 With SL XAUUSDm,H1: initialized
+0	15:33:56.969	Madum Scalper EA V6 With SL XAUUSDm,H1: uninit reason 3
+0	15:33:56.980	Heiken Ashi XAUUSDm,H1: uninit reason 3
+0	15:33:56.980	Big Profit Scalper XAUUSDm,H1: uninit reason 3
+0	15:33:56.981	Heiken Ashi XAUUSDm,M5: initialized
+0	15:33:56.982	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:33:57.055	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:33:57.055	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	15:33:57.119	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	15:34:43.552	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 3
+0	15:34:43.555	Heiken Ashi XAUUSDm,M5: uninit reason 3
+0	15:34:43.555	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	15:34:43.557	Heiken Ashi XAUUSDm,M1: initialized
+0	15:34:43.558	Big Profit Scalper XAUUSDm,M1: initialized
+0	15:34:43.637	Madum Scalper EA V6 With SL XAUUSDm,M1: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:34:43.637	Madum Scalper EA V6 With SL XAUUSDm,M1: ?? StopsLevel broker: 0.0 point(s)
+1	15:34:43.668	Big Profit Scalper XAUUSDm,M1: cannot set timer (1)
+0	15:34:43.736	Madum Scalper EA V6 With SL XAUUSDm,M1: initialized
+0	15:37:55.233	Madum Scalper EA V6 With SL XAUUSDm,M1: uninit reason 3
+0	15:37:55.246	Heiken Ashi XAUUSDm,M1: uninit reason 3
+0	15:37:55.246	Big Profit Scalper XAUUSDm,M1: uninit reason 3
+0	15:37:55.248	Heiken Ashi XAUUSDm,M5: initialized
+0	15:37:55.249	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:37:55.321	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:37:55.321	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	15:37:55.384	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	15:50:02.520	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 3
+0	15:50:02.534	Heiken Ashi XAUUSDm,M5: uninit reason 3
+0	15:50:02.534	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	15:50:02.539	Heiken Ashi XAUUSDm,M1: initialized
+0	15:50:02.540	Big Profit Scalper XAUUSDm,M1: initialized
+0	15:50:02.618	Madum Scalper EA V6 With SL XAUUSDm,M1: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:50:02.618	Madum Scalper EA V6 With SL XAUUSDm,M1: ?? StopsLevel broker: 0.0 point(s)
+1	15:50:02.646	Big Profit Scalper XAUUSDm,M1: cannot set timer (1)
+0	15:50:02.716	Madum Scalper EA V6 With SL XAUUSDm,M1: initialized
+0	15:50:39.694	Madum Scalper EA V6 With SL XAUUSDm,M1: uninit reason 3
+0	15:50:39.702	Heiken Ashi XAUUSDm,M1: uninit reason 3
+0	15:50:39.702	Big Profit Scalper XAUUSDm,M1: uninit reason 3
+0	15:50:39.705	Heiken Ashi XAUUSDm,M5: initialized
+0	15:50:39.706	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:50:39.777	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:50:39.777	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	15:50:39.827	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	16:09:59.865	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3352.024, TP 3352.124, SL 3351.974
+2	16:10:00.136	Madum Scalper EA V6 With SL XAUUSDm,M5: open #797936285 buy stop 0.10 XAUUSDm at 3353.698 sl: 3350.198 tp: 3358.198 ok
+0	16:10:00.136	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3353.698
+2	16:37:11.339	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797936285 buy 0.10 XAUUSDm at 3353.712 sl: 3354.127 tp: 3358.198 ok
+2	16:37:11.727	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #797936285 buy 0.10 XAUUSDm at 3353.712 sl: 3354.144 tp: 3358.198 ok
+0	16:40:08.105	Big Profit Scalper XAUUSDm,M5: uninit reason 1
+0	16:40:08.115	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	16:40:09.473	Heiken Ashi XAUUSDm,M5: uninit reason 1
+0	16:40:09.476	Custom indicator Heiken Ashi XAUUSDm,M5: removed
+0	16:40:49.965	Custom indicator ATR XAUUSDm,M5: loaded successfully
+0	16:40:53.190	ATR XAUUSDm,M5: initialized
+0	16:50:01.270	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 2
+0	16:50:01.278	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	16:50:01.298	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	16:50:01.318	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	16:50:01.318	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	16:50:01.343	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	16:50:01.409	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	16:55:57.345	ATR XAUUSDm,M5: uninit reason 4
+0	16:55:57.345	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 4
+0	16:55:57.364	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	16:55:57.366	Custom indicator ATR XAUUSDm,M5: removed
+0	21:54:40.401	Custom indicator ATR XAUUSDm,M5: loaded successfully
+0	21:54:41.508	ATR XAUUSDm,M5: initialized
+0	21:54:47.190	ATR XAUUSDm,M5: uninit reason 3
+0	21:54:47.195	ATR XAUUSDm,M15: initialized
+0	21:55:14.030	ATR XAUUSDm,M15: uninit reason 3
+0	21:55:14.059	ATR XAUUSDm,H1: initialized
+0	21:55:21.180	ATR XAUUSDm,H1: uninit reason 3
+0	21:55:21.204	ATR XAUUSDm,Daily: initialized
+0	21:55:38.461	ATR XAUUSDm,Daily: uninit reason 3
+0	21:55:38.464	ATR XAUUSDm,M5: initialized
+0	21:55:43.174	Custom indicator Bands XAUUSDm,M5: loaded successfully
+0	21:55:44.316	Bands XAUUSDm,M5: initialized
+0	21:59:14.378	Bands XAUUSDm,M5: uninit reason 1
+0	21:59:14.382	Custom indicator Bands XAUUSDm,M5: removed

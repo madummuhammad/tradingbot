@@ -1,0 +1,12 @@
+IndicatorName=Big Profit Scalper
+LotSize=0.1
+Slippage=3
+TakeProfitPips=5000
+OnlyOncePerCandle=true
+OrdersPerSignal=1
+MultiOrder=false
+BreakEvenPips=1500
+TrailingStartPips=2000
+TrailingStepPips=500
+MagicNumber=222222
+StopLossPips=3000

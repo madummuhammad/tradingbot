@@ -1,0 +1,2974 @@
+0	08:25:29.057	Compiling 'latihan'
+0	08:25:32.324	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	08:25:32.333	Custom indicator Momentum XAUUSDm,M5: loaded successfully
+0	08:25:32.373	Big Profit Scalper XAUUSDm,M5: initialized
+0	08:25:32.387	Momentum XAUUSDm,M5: initialized
+0	08:59:59.869	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3343.905, TP 3344.005, SL 3343.855
+0	09:19:59.445	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3340.213, TP 3340.113, SL 3340.263
+0	10:33:58.577	Big Profit Scalper XAUUSDm,M5: uninit reason 9
+0	10:33:58.585	Momentum XAUUSDm,M5: uninit reason 9
+0	10:33:58.699	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	10:33:58.705	Custom indicator Momentum XAUUSDm,M5: removed
+0	10:34:02.129	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	10:34:02.142	Custom indicator Momentum XAUUSDm,M5: loaded successfully
+0	10:34:02.173	Big Profit Scalper XAUUSDm,M5: initialized
+0	10:34:02.189	Momentum XAUUSDm,M5: initialized
+0	10:39:59.779	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3340.508, TP 3340.608, SL 3340.458
+0	11:15:08.772	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3339.263, TP 3339.163, SL 3339.313
+0	11:25:36.449	Big Profit Scalper XAUUSDm,M5: uninit reason 9
+0	11:25:36.452	Momentum XAUUSDm,M5: uninit reason 9
+0	11:25:36.520	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	11:25:36.524	Custom indicator Momentum XAUUSDm,M5: removed
+0	11:25:39.510	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	11:25:39.521	Custom indicator Momentum XAUUSDm,M5: loaded successfully
+0	11:25:39.543	Big Profit Scalper XAUUSDm,M5: initialized
+0	11:25:39.556	Momentum XAUUSDm,M5: initialized
+0	11:31:45.734	Expert latihan XAUUSDm,M5: loaded successfully
+0	11:31:49.009	latihan XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=1500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=300; TrailingStartPips=400; TrailingStepPips=50; MagicNumber=111111; StopLossPips=1000; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	11:31:49.045	latihan XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:31:49.046	latihan XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	11:31:49.082	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	11:31:49.158	latihan XAUUSDm,M5: initialized
+3	11:35:05.944	latihan XAUUSDm,M5: shutdown by timeout
+1	11:35:13.449	latihan XAUUSDm,M5: Abnormal termination
+0	11:35:13.449	latihan XAUUSDm,M5: uninit reason 2
+0	11:35:13.452	Expert latihan XAUUSDm,M5: removed
+0	11:35:13.465	Expert latihan XAUUSDm,M5: loaded successfully
+0	11:35:13.487	latihan XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:35:13.487	latihan XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	11:35:13.537	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3341.540, TP 3341.640, SL 3341.490
+0	11:35:13.585	latihan XAUUSDm,M5: initialized
+0	11:35:13.585	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:13.706	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:14.734	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:15.372	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:15.402	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:15.467	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:17.676	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:18.097	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:19.309	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:22.720	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:22.736	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:23.735	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:25.741	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:25.800	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:27.411	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:27.503	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:27.521	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:37.993	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:40.408	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:41.952	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:43.141	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:43.406	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:44.453	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:45.615	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:50.065	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:51.782	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:53.049	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:53.689	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:53.722	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:54.464	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:57.341	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.207	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.238	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.315	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.379	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.426	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.445	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.457	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:58.504	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:35:59.403	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:00.489	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:01.414	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:01.445	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:02.184	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:03.528	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:03.560	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:04.196	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:04.828	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:04.843	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:04.874	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:04.968	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:06.005	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:07.255	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:08.274	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:09.309	latihan XAUUSDm,M5: uninit reason 2
+0	11:36:09.316	Expert latihan XAUUSDm,M5: removed
+0	11:36:09.326	Expert latihan XAUUSDm,M5: loaded successfully
+0	11:36:09.348	latihan XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:36:09.348	latihan XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	11:36:09.381	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	11:36:09.450	latihan XAUUSDm,M5: initialized
+0	11:36:09.450	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:09.451	latihan XAUUSDm,M5: fileHandle: 1
+0	11:36:10.661	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:10.662	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:12.245	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:12.245	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:12.866	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:12.866	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:13.965	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:13.965	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:14.438	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:14.438	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:14.513	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:14.513	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:14.669	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:14.669	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:14.855	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:14.855	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:15.072	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:15.073	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:15.089	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:15.089	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:15.385	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:15.385	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:15.526	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:15.527	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:16.455	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:16.455	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:17.649	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:17.649	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:18.359	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:18.359	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:18.588	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:18.589	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:18.666	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:18.667	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:18.728	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:18.730	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:18.743	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:18.744	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:19.550	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:19.550	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:19.707	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:19.707	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:20.626	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:20.627	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:20.689	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:20.689	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:21.369	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:21.369	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:22.444	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:22.444	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:24.204	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:24.206	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:24.267	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:24.267	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:24.317	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:24.317	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:24.527	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:24.528	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:25.289	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:25.290	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:26.396	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:26.396	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:27.786	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:27.787	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:29.378	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:29.379	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:30.707	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:30.707	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:31.696	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:31.697	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:31.725	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:31.725	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:31.742	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:31.742	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:32.227	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:32.227	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:32.785	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:32.785	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:33.786	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:33.788	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:34.787	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:34.787	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:35.963	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:35.964	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:36.151	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:36.151	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:36.551	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:36.552	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:37.060	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:37.060	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:38.348	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:38.349	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:39.476	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:39.476	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:40.833	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:40.833	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:43.193	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:43.195	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:44.434	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:44.435	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:46.226	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:46.226	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:47.455	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:47.456	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:47.845	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:47.845	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:47.922	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:47.922	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:48.926	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:48.926	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:50.246	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:50.246	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:51.459	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:51.459	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:52.689	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:52.689	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:55.560	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:55.560	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:56.858	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:56.859	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:57.954	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:57.954	latihan XAUUSDm,M5: fileHandle: -1
+0	11:36:59.197	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:36:59.197	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:00.330	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:00.330	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:01.403	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:01.403	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:01.509	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:01.509	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:01.539	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:01.539	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:01.586	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:01.586	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:02.483	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:02.484	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:02.757	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:02.757	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:03.069	latihan XAUUSDm,M5: uninit reason 2
+0	11:37:03.076	Expert latihan XAUUSDm,M5: removed
+0	11:37:03.087	Expert latihan XAUUSDm,M5: loaded successfully
+0	11:37:03.107	latihan XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:37:03.107	latihan XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	11:37:03.134	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	11:37:03.205	latihan XAUUSDm,M5: initialized
+0	11:37:03.331	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:03.332	latihan XAUUSDm,M5: fileHandle: 1
+0	11:37:03.332	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:04.466	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:04.467	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:04.467	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:05.609	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:05.609	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:05.609	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:06.332	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:06.332	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:06.332	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:06.427	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:06.427	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:06.427	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:06.825	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:06.826	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:06.826	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:08.274	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:08.274	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:08.274	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:08.886	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:08.886	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:08.886	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:10.038	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:10.038	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:10.038	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:11.145	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:11.146	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:11.146	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:12.535	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:12.535	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:12.535	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:12.766	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:12.766	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:12.766	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:13.138	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:13.138	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:13.138	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:13.617	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:13.617	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:13.617	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:14.832	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:14.832	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:14.832	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:15.901	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:15.901	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:15.901	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:15.976	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:15.976	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:15.976	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:17.229	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:17.229	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:17.229	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:18.675	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:18.675	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:18.675	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:22.256	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:22.256	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:22.256	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:24.774	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:24.775	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:24.775	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:26.336	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:26.336	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:26.336	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:28.718	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:28.718	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:28.718	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:29.859	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:29.859	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:29.859	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:30.939	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:30.939	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:30.939	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:33.222	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:33.223	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:33.223	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:35.695	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:35.695	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:35.695	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:36.342	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:36.342	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:36.342	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:36.391	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:36.391	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:36.391	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:36.994	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:36.994	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:36.994	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:37.024	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:37.024	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:37.024	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:37.194	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:37.194	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:37.194	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:38.348	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:38.348	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:38.348	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:39.412	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:39.412	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:39.412	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:40.769	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:40.769	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:40.769	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:42.947	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:42.949	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:42.949	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:44.447	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:44.447	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:44.447	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:46.522	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:46.522	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:46.522	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:48.491	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:48.492	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:48.492	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:49.505	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:49.505	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:49.505	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:50.950	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:50.950	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:50.950	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:54.629	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:54.629	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:54.629	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:55.325	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:55.325	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:55.325	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:57.442	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:57.443	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:57.443	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:58.457	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:58.458	latihan XAUUSDm,M5: fileHandle: -1
+0	11:37:58.458	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:37:59.687	latihan XAUUSDm,M5: uninit reason 2
+0	11:37:59.693	Expert latihan XAUUSDm,M5: removed
+0	11:37:59.704	Expert latihan XAUUSDm,M5: loaded successfully
+0	11:37:59.726	latihan XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:37:59.726	latihan XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	11:37:59.752	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	11:37:59.818	latihan XAUUSDm,M5: initialized
+0	11:37:59.818	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:37:59.818	latihan XAUUSDm,M5: fileHandle: 1
+0	11:37:59.818	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+3	11:38:33.125	latihan XAUUSDm,M5: shutdown by timeout
+1	11:38:40.659	latihan XAUUSDm,M5: Abnormal termination
+0	11:38:40.659	latihan XAUUSDm,M5: uninit reason 2
+0	11:38:40.685	Expert latihan XAUUSDm,M5: removed
+0	11:38:40.790	Expert latihan XAUUSDm,M5: loaded successfully
+0	11:38:40.955	latihan XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:38:40.955	latihan XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	11:38:40.955	latihan XAUUSDm,M5: initialized
+0	11:38:41.258	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:41.259	latihan XAUUSDm,M5: fileHandle: 1
+0	11:38:41.259	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:42.186	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:42.186	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:42.186	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:42.186	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:38:45.616	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:45.616	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:45.616	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:45.616	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:38:49.035	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:49.035	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:49.035	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:49.035	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:38:52.374	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:52.374	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:52.374	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:52.374	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:38:55.316	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:55.316	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:55.316	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:55.316	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:38:56.585	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:56.585	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:56.585	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:56.585	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:38:58.745	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:58.746	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:58.746	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:58.746	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:38:59.926	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:38:59.926	latihan XAUUSDm,M5: fileHandle: -1
+0	11:38:59.926	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:38:59.926	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:03.099	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:03.100	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:03.100	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:03.100	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:04.482	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:04.482	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:04.482	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:04.482	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:08.997	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:08.998	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:08.998	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:08.998	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:10.102	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:10.104	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:10.104	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:10.104	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:10.597	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:10.597	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:10.598	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:10.598	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:12.010	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:12.010	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:12.010	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:12.010	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:13.678	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:13.678	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:13.678	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:13.678	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:15.713	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:15.715	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:15.715	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:15.715	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:15.777	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:15.777	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:15.777	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:15.777	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:15.809	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:15.810	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:15.810	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:15.810	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:15.838	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:15.839	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:15.839	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:15.839	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:15.884	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:15.885	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:15.885	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:15.885	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:16.945	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:16.945	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:16.945	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:16.945	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:18.505	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:18.505	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:18.505	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:18.505	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:20.185	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:20.185	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:20.185	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:20.185	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:20.511	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:20.511	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:20.511	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:20.511	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:20.620	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:20.620	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:20.620	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:20.620	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:20.760	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:20.760	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:20.760	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:20.760	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:21.163	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:21.163	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:21.163	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:21.163	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:21.490	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:21.490	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:21.490	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:21.490	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:22.293	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:22.294	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:22.294	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:22.294	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:22.324	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:22.324	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:22.324	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:22.324	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:22.557	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:22.557	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:22.557	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:22.557	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:23.006	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:23.006	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:23.006	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:23.006	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:25.984	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:25.984	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:25.984	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:25.984	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:26.187	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:26.188	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:26.188	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:26.188	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:26.250	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:26.251	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:26.251	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:26.251	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:26.281	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:26.281	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:26.281	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:26.281	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:26.329	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:26.329	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:26.329	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:26.329	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:26.936	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:26.936	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:26.936	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:26.936	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:27.465	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:27.466	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:27.466	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:27.466	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:27.527	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:27.527	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:27.527	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:27.527	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:27.557	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:27.557	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:27.557	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:27.557	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:27.590	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:27.590	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:27.590	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:27.590	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:27.636	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:27.636	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:27.636	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:27.636	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:27.712	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:27.712	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:27.712	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:27.712	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:29.034	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:29.034	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:29.034	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:29.034	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:30.137	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:30.137	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:30.137	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:30.137	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:31.528	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:31.528	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:31.528	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:31.528	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:32.560	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:32.560	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:32.560	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:32.560	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:32.807	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:32.807	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:32.807	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:32.807	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:32.838	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:32.838	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:32.838	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:32.838	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:33.255	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:33.255	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:33.255	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:33.255	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:33.285	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:33.286	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:33.286	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:33.286	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:34.043	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:34.043	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:34.043	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:34.043	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:35.281	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:35.281	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:35.281	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:35.281	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:37.485	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:37.486	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:37.486	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:37.486	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:38.493	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:38.494	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:38.494	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:38.494	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:38.542	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:38.542	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:38.542	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:38.542	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:38.962	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:38.963	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:38.963	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:38.963	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:40.000	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:40.000	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:40.000	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:40.000	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:41.088	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:41.088	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:41.088	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:41.088	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:41.149	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:41.149	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:41.149	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:41.149	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:41.257	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:41.257	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:41.257	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:41.257	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:42.293	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:42.293	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:42.293	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:42.293	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:43.143	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:43.144	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:43.144	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:43.144	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:43.160	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:43.160	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:43.160	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:43.160	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:43.192	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:43.192	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:43.192	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:43.192	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:44.561	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:44.561	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:44.561	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:44.561	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:45.566	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:45.566	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:45.566	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:45.566	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:45.675	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:45.675	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:45.675	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:45.675	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:46.095	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:46.095	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:46.095	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:46.095	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:47.587	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:47.588	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:47.588	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:47.588	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:49.374	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:49.374	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:49.374	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:49.374	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:49.839	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:49.840	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:49.840	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:49.840	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:49.979	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:49.980	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:49.980	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:49.980	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.059	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.059	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.059	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.059	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.137	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.137	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.137	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.137	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.230	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.230	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.230	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.230	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.338	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.338	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.338	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.338	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.417	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.417	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.417	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.417	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.477	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.478	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.478	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.478	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.570	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.570	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.570	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.570	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.621	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.621	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.621	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.621	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:50.863	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:50.864	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:50.864	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:50.864	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:51.921	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:51.921	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:51.921	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:51.921	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:52.793	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:52.793	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:52.793	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:52.793	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:53.803	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:53.804	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:53.804	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:53.804	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:54.036	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:54.036	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:54.036	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:54.036	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:55.032	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:55.032	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:55.032	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:55.032	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:56.370	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:56.370	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:56.370	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:56.370	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:57.474	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:57.475	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:57.475	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:57.475	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:58.653	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:58.654	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:58.654	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:58.654	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:58.763	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:58.763	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:58.763	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:58.763	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:39:59.942	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:39:59.942	latihan XAUUSDm,M5: fileHandle: -1
+0	11:39:59.942	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:39:59.942	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:00.094	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:00.094	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:00.094	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:00.094	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:00.125	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:00.125	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:00.125	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:00.125	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:00.636	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:00.636	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:00.636	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:00.636	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:01.146	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:01.147	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:01.147	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:01.147	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:01.193	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:01.194	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:01.194	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:01.194	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:01.301	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:01.303	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:01.303	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:01.303	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:01.318	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:01.318	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:01.318	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:01.318	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:01.430	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:01.430	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:01.430	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:01.430	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:01.645	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:01.645	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:01.645	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:01.645	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:02.090	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:02.090	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:02.090	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:02.090	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:02.183	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:02.183	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:02.183	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:02.183	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:02.724	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:02.725	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:02.725	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:02.725	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:03.893	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:03.894	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:03.894	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:03.894	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:04.405	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:04.405	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:04.405	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:04.405	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:04.466	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:04.466	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:04.466	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:04.466	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:04.545	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:04.545	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:04.545	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:04.545	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:04.902	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:04.903	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:04.903	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:04.903	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:04.979	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:04.979	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:04.979	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:04.979	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:04.995	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:04.995	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:04.995	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:04.995	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:05.059	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:05.059	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:05.059	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:05.059	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:05.106	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:05.106	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:05.106	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:05.106	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:05.277	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:05.279	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:05.279	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:05.279	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:05.648	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:05.649	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:05.649	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:05.649	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:06.083	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:06.083	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:06.083	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:06.083	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:06.206	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:06.206	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:06.206	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:06.206	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:06.534	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:06.534	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:06.534	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:06.534	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:06.580	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:06.580	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:06.580	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:06.580	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:06.628	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:06.628	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:06.628	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:06.628	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:06.659	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:06.659	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:06.659	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:06.659	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:07.636	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:07.636	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:07.636	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:07.636	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:07.917	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:07.917	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:07.917	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:07.917	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:09.132	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:09.132	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:09.132	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:09.132	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:09.800	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:09.800	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:09.800	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:09.800	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:09.893	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:09.893	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:09.893	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:09.893	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:09.972	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:09.972	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:09.972	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:09.972	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:10.065	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:10.065	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:10.065	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:10.065	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:10.091	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:10.091	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:10.091	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:10.091	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:11.090	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:11.090	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:11.090	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:11.090	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:12.018	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:12.018	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:12.018	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:12.018	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:12.409	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:12.409	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:12.409	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:12.409	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:12.996	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:12.996	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:12.996	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:12.996	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:14.112	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:14.112	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:14.112	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:14.112	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:14.159	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:14.159	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:14.159	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:14.159	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:15.005	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:15.006	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:15.006	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:15.006	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:16.094	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:16.095	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:16.095	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:16.095	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:16.330	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:16.330	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:16.330	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:16.330	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:16.795	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:16.795	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:16.795	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:16.795	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:17.798	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:17.799	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:17.799	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:17.799	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:18.155	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:18.156	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:18.156	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:18.156	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:19.312	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:19.312	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:19.312	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:19.312	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:20.480	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:20.481	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:20.481	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:20.481	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:21.505	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:21.505	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:21.505	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:21.505	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:22.242	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:22.242	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:22.242	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:22.242	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:22.520	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:22.521	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:22.521	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:22.521	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:23.592	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:23.592	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:23.592	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:23.592	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:26.546	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:26.547	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:26.547	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:26.547	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:27.830	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:27.830	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:27.830	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:27.830	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:28.681	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:28.681	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:28.681	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:28.681	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:28.744	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:28.744	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:28.744	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:28.744	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:28.868	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:28.868	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:28.868	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:28.868	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:29.986	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:29.986	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:29.986	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:29.986	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:31.423	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:31.423	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:31.423	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:31.423	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:32.507	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:32.507	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:32.507	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:32.507	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:33.845	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:33.845	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:33.845	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:33.845	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:33.893	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:33.893	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:33.893	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:33.893	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:33.940	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:33.940	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:33.940	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:33.940	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:35.291	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:35.292	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:35.292	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:35.292	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:35.712	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:35.713	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:35.713	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:35.713	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:36.521	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:36.521	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:36.521	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:36.521	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:36.582	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:36.583	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:36.583	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:36.583	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:37.345	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:37.345	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:37.345	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:37.345	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:37.406	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:37.406	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:37.406	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:37.406	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:38.186	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:38.186	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:38.186	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:38.186	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:38.215	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:38.215	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:38.215	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:38.215	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:38.233	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:38.233	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:38.233	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:38.233	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:39.219	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:39.219	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:39.219	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:39.219	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:40.246	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:40.246	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:40.246	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:40.246	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:41.255	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:41.256	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:41.256	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:41.256	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:42.701	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:42.701	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:42.701	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:42.701	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:43.815	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:43.815	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:43.815	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:43.815	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:45.113	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:45.114	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:45.114	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:45.114	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:45.378	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:45.379	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:45.379	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:45.379	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:46.388	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:46.389	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:46.389	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:46.389	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:46.684	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:46.684	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:46.684	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:46.684	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:46.777	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:46.777	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:46.777	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:46.777	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:46.976	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:46.976	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:46.976	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:46.976	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:47.674	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:47.675	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:47.675	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:47.675	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:48.044	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:48.044	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:48.044	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:48.044	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:48.074	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:48.075	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:48.075	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:48.075	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:48.106	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:48.106	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:48.106	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:48.106	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:48.197	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:48.198	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:48.198	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:48.198	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:48.244	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:48.244	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:48.244	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:48.244	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:48.398	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:48.399	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:48.399	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:48.399	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:48.429	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:48.429	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:48.429	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:48.429	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:49.049	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:49.050	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:49.050	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:49.050	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:49.143	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:49.143	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:49.143	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:49.143	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:49.315	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:49.316	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:49.316	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:49.316	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:49.620	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:49.620	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:49.620	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:49.620	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:51.239	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:51.239	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:51.239	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:51.239	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:51.858	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:51.858	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:51.858	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:51.858	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:51.878	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:51.879	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:51.879	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:51.879	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:51.919	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:51.919	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:51.919	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:51.919	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:51.949	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:51.950	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:51.950	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:51.950	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:51.996	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:51.996	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:51.996	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:51.996	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:52.027	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:52.028	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:52.028	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:52.028	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:52.073	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:52.073	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:52.073	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:52.073	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:53.047	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:53.047	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:53.047	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:53.047	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:53.325	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:53.325	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:53.325	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:53.325	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:53.340	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:53.341	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:53.341	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:53.341	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:54.255	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:54.255	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:54.255	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:54.255	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:55.262	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:55.262	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:55.262	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:55.262	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:55.527	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:55.528	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:55.528	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:55.528	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:55.557	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:55.558	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:55.558	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:55.558	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:55.605	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:55.605	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:55.605	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:55.605	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:55.680	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:55.681	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:55.681	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:55.681	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:55.728	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:55.728	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:55.728	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:55.728	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:55.838	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:55.838	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:55.838	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:55.838	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:56.366	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:56.367	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:56.367	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:56.367	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:56.426	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:56.427	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:56.427	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:56.427	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:56.472	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:56.472	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:56.472	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:56.472	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:56.505	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:56.506	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:56.506	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:56.506	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:56.537	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:56.537	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:56.537	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:56.537	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:56.582	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:56.582	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:56.582	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:56.582	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:57.574	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:57.575	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:57.575	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:57.575	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:57.637	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:57.637	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:57.637	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:57.637	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:57.652	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:57.652	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:57.652	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:57.652	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:57.690	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:57.690	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:57.690	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:57.690	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:57.745	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:57.745	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:57.745	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:57.745	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:57.823	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:57.823	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:57.823	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:57.823	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:40:58.874	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:40:58.874	latihan XAUUSDm,M5: fileHandle: -1
+0	11:40:58.875	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:40:58.875	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:00.238	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:00.238	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:00.238	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:00.238	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:00.485	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:00.486	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:00.486	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:00.486	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:00.565	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:00.565	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:00.565	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:00.565	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:00.627	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:00.628	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:00.628	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:00.628	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:00.705	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:00.705	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:00.705	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:00.705	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:00.906	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:00.907	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:00.907	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:00.907	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:02.052	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:02.052	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:02.052	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:02.052	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:02.582	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:02.582	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:02.582	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:02.582	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:02.676	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:02.676	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:02.676	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:02.676	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:02.690	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:02.692	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:02.692	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:02.692	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:02.722	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:02.722	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:02.722	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:02.722	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:02.786	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:02.786	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:02.786	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:02.786	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:03.283	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:03.283	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:03.283	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:03.283	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:03.826	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:03.826	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:03.826	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:03.826	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:05.080	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:05.080	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:05.080	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:05.080	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:06.134	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:06.134	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:06.134	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:06.134	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:07.143	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:07.143	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:07.143	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:07.143	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:07.205	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:07.206	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:07.206	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:07.206	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:07.250	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:07.251	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:07.251	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:07.251	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:08.548	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:08.549	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:08.549	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:08.549	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:09.151	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:09.152	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:09.152	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:09.152	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:09.230	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:09.231	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:09.231	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:09.231	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:09.308	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:09.308	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:09.308	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:09.308	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:09.477	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:09.478	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:09.478	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:09.478	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:09.848	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:09.849	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:09.849	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:09.849	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:09.879	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:09.880	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:09.880	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:09.880	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:09.941	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:09.942	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:09.942	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:09.942	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:10.785	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:10.786	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:10.786	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:10.786	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:10.834	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:10.834	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:10.834	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:10.834	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:10.902	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:10.903	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:10.903	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:10.903	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:11.513	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:11.513	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:11.513	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:11.513	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:11.559	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:11.559	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:11.559	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:11.559	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:12.603	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:12.603	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:12.603	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:12.603	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:13.440	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:13.440	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:13.440	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:13.440	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:13.471	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:13.471	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:13.471	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:13.471	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:13.502	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:13.502	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:13.502	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:13.502	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:13.532	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:13.533	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:13.533	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:13.533	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:14.046	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:14.047	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:14.047	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:14.047	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:14.109	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:14.109	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:14.109	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:14.109	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:14.155	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:14.156	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:14.156	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:14.156	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:14.235	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:14.235	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:14.235	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:14.235	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:14.559	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:14.559	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:14.559	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:14.559	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:14.984	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:14.984	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:14.984	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:14.984	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:15.000	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:15.000	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:15.000	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:15.000	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:15.045	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:15.045	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:15.045	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:15.045	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:17.300	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:17.300	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:17.300	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:17.300	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:18.093	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:18.093	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:18.093	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:18.093	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:19.455	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:19.456	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:19.456	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:19.456	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:20.558	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:20.559	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:20.559	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:20.559	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:21.616	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:21.616	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:21.616	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:21.616	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:22.438	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:22.439	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:22.439	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:22.439	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:24.346	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:24.346	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:24.346	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:24.346	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:24.406	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:24.406	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:24.406	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:24.406	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:24.670	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:24.670	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:24.670	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:24.670	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:26.243	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:26.244	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:26.244	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:26.244	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:27.453	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:27.453	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:27.453	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:27.453	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:28.760	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:28.761	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:28.761	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:28.761	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:29.792	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:29.792	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:29.792	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:29.792	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:30.893	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:30.893	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:30.893	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:30.893	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:31.360	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:31.361	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:31.361	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:31.361	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:31.391	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:31.391	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:31.391	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:31.391	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:32.360	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:32.360	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:32.360	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:32.360	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:34.282	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:34.282	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:34.282	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:34.282	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:34.483	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:34.483	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:34.483	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:34.483	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:34.579	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:34.579	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:34.579	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:34.579	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:35.826	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:35.826	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:35.826	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:35.826	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:36.292	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:36.292	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:36.292	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:36.292	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:37.465	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:37.465	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:37.465	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:37.465	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:38.468	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:38.468	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:38.468	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:38.468	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:39.515	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:39.515	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:39.515	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:39.515	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:39.794	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:39.794	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:39.794	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:39.794	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:39.873	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:39.873	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:39.873	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:39.873	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:40.155	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:40.156	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:40.156	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:40.156	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:41.278	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:41.278	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:41.278	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:41.278	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:41.958	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:41.958	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:41.958	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:41.958	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:42.347	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:42.348	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:42.348	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:42.348	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:44.906	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:44.906	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:44.906	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:44.906	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:44.984	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:44.985	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:44.985	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:44.985	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:45.186	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:45.186	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:45.186	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:45.186	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:45.295	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:45.295	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:45.295	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:45.295	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:45.310	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:45.310	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:45.310	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:45.310	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:45.405	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:45.406	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:45.406	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:45.406	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:45.484	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:45.484	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:45.484	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:45.484	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:45.529	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:45.529	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:45.529	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:45.529	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:45.917	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:45.917	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:45.917	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:45.917	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:46.307	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:46.308	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:46.308	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:46.308	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:46.354	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:46.354	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:46.354	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:46.354	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:46.388	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:46.388	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:46.388	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:46.388	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:46.416	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:46.416	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:46.416	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:46.416	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:46.967	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:46.967	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:46.967	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:46.967	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:48.779	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:48.779	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:48.779	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:48.779	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:49.105	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:49.105	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:49.105	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:49.105	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:49.185	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:49.185	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:49.185	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:49.185	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:50.322	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:50.322	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:50.322	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:50.322	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:51.464	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:51.464	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:51.464	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:51.464	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:51.539	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:51.539	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:51.539	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:51.539	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:51.571	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:51.572	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:51.572	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:51.572	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:51.946	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:51.946	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:51.946	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:51.946	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:53.454	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:53.454	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:53.454	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:53.454	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:54.854	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:54.854	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:54.854	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:54.854	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:54.901	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:54.902	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:54.902	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:54.902	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:54.965	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:54.965	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:54.965	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:54.965	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:54.998	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:54.998	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:54.998	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:54.998	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:55.153	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:55.154	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:55.154	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:55.154	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:55.215	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:55.216	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:55.216	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:55.216	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:56.538	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:56.538	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:56.538	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:56.538	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:56.617	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:56.617	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:56.617	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:56.617	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:56.925	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:56.925	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:56.925	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:56.925	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:56.972	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:56.972	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:56.972	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:56.972	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:57.002	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:57.003	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:57.003	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:57.003	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:57.112	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:57.113	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:57.113	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:57.113	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:57.564	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:57.565	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:57.565	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:57.565	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:58.631	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:58.632	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:58.632	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:58.632	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:59.572	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:59.572	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:59.572	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:59.572	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:41:59.601	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:41:59.601	latihan XAUUSDm,M5: fileHandle: -1
+0	11:41:59.601	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:41:59.601	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:00.426	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:00.426	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:00.426	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:00.426	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:00.456	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:00.457	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:00.457	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:00.457	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:00.941	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:00.941	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:00.941	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:00.941	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:02.242	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:02.243	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:02.243	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:02.243	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:03.659	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:03.659	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:03.659	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:03.659	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:05.397	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:05.397	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:05.397	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:05.397	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:05.426	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:05.428	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:05.428	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:05.428	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:05.442	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:05.443	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:05.443	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:05.443	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:05.534	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:05.534	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:05.534	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:05.534	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:06.419	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:06.420	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:06.420	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:06.420	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:06.449	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:06.450	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:06.450	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:06.450	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:06.480	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:06.480	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:06.480	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:06.480	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:06.511	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:06.511	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:06.511	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:06.511	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:06.788	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:06.788	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:06.788	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:06.788	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:06.835	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:06.836	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:06.836	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:06.836	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:07.052	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:07.053	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:07.053	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:07.053	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:08.076	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:08.076	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:08.076	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:08.076	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:08.215	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:08.216	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:08.216	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:08.216	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:09.208	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:09.208	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:09.208	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:09.208	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:09.240	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:09.240	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:09.240	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:09.240	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:09.268	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:09.269	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:09.269	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:09.269	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:09.409	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:09.410	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:09.410	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:09.410	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:10.470	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:10.471	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:10.471	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:10.471	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:11.574	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:11.576	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:11.576	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:11.576	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:12.417	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:12.418	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:12.418	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:12.418	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:12.464	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:12.465	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:12.465	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:12.465	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:12.495	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:12.495	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:12.495	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:12.495	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:12.681	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:12.681	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:12.681	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:12.681	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:12.713	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:12.713	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:12.713	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:12.713	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:13.753	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:13.753	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:13.753	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:13.753	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:14.948	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:14.948	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:14.948	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:14.948	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:15.984	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:15.984	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:15.984	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:15.984	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:17.117	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:17.117	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:17.117	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:17.117	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:18.717	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:18.717	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:18.717	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:18.717	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:19.944	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:19.944	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:19.944	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:19.944	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:20.038	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:20.038	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:20.038	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:20.038	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:21.035	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:21.035	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:21.035	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:21.035	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:21.839	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:21.839	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:21.839	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:21.839	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:22.803	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:22.803	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:22.803	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:22.803	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:23.561	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:23.562	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:23.562	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:23.562	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:24.670	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:24.671	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:24.671	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:24.671	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:26.214	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:26.214	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:26.214	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:26.214	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:27.797	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:27.798	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:27.798	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:27.798	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:27.858	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:27.859	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:27.859	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:27.859	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:27.890	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:27.890	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:27.890	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:27.890	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:27.921	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:27.921	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:27.921	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:27.921	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:27.967	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:27.967	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:27.967	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:27.967	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:28.027	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:28.027	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:28.027	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:28.027	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:29.087	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:29.088	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:29.088	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:29.088	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:30.005	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:30.006	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:30.006	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:30.006	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:31.952	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:31.952	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:31.952	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:31.952	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:33.545	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:33.545	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:33.545	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:33.545	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:34.699	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:34.699	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:34.699	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:34.699	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:35.486	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:35.487	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:35.487	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:35.487	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:35.534	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:35.534	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:35.534	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:35.534	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:35.581	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:35.581	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:35.581	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:35.581	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:35.920	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:35.920	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:35.920	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:35.920	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:35.936	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:35.936	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:35.936	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:35.936	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:37.581	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:37.581	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:37.581	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:37.581	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:40.324	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:40.325	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:40.325	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:40.325	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:41.329	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:41.330	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:41.330	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:41.330	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:41.623	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:41.624	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:41.624	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:41.624	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:42.676	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:42.676	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:42.676	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:42.676	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:44.783	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:44.784	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:44.784	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:44.784	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:45.949	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:45.949	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:45.949	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:45.949	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:46.276	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:46.276	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:46.276	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:46.276	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:46.306	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:46.306	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:46.306	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:46.306	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:46.414	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:46.414	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:46.414	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:46.414	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:46.477	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:46.478	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:46.478	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:46.478	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:46.660	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:46.660	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:46.660	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:46.660	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:46.693	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:46.693	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:46.693	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:46.693	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:47.684	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:47.684	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:47.684	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:47.684	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:48.195	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:48.195	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:48.195	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:48.195	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:49.237	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:49.238	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:49.238	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:49.238	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:50.262	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:50.262	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:50.262	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:50.262	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:50.962	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:50.962	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:50.962	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:50.962	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:50.994	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:50.995	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:50.995	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:50.995	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:51.804	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:51.804	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:51.804	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:51.804	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:52.998	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:52.998	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:52.998	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:52.998	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:54.014	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:54.014	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:54.014	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:54.014	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:55.146	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:55.147	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:55.147	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:55.147	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:55.303	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:55.304	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:55.304	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:55.304	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:55.461	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:55.461	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:55.461	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:55.461	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:56.293	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:56.293	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:56.293	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:56.293	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:58.241	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:58.241	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:58.241	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:58.241	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:42:59.335	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:42:59.335	latihan XAUUSDm,M5: fileHandle: -1
+0	11:42:59.335	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:42:59.335	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:00.268	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:00.268	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:00.268	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:00.268	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:00.300	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:00.300	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:00.300	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:00.300	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:01.874	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:01.875	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:01.875	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:01.875	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:03.174	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:03.174	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:03.174	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:03.174	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:04.699	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:04.700	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:04.700	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:04.700	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:06.523	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:06.524	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:06.524	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:06.524	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:06.555	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:06.555	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:06.555	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:06.555	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:06.585	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:06.585	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:06.585	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:06.585	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:07.560	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:07.561	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:07.561	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:07.561	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:08.854	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:08.854	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:08.854	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:08.854	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:10.035	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:10.035	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:10.035	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:10.035	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:11.775	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:11.775	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:11.775	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:11.775	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:12.845	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:12.846	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:12.846	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:12.846	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:12.938	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:12.938	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:12.938	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:12.938	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:12.984	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:12.985	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:12.985	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:12.985	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:13.062	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:13.063	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:13.063	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:13.063	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:14.119	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:14.119	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:14.119	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:14.119	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:15.278	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:15.279	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:15.279	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:15.279	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:16.431	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:16.431	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:16.431	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:16.431	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:17.576	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:17.576	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:17.576	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:17.576	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:18.916	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:18.917	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:18.917	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:18.917	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:20.106	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:20.107	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:20.107	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:20.107	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:20.183	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:20.184	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:20.184	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:20.184	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:20.260	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:20.260	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:20.260	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:20.260	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:21.405	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:21.406	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:21.406	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:21.406	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:21.517	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:21.517	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:21.517	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:21.517	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:21.626	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:21.627	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:21.627	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:21.627	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:21.657	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:21.657	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:21.657	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:21.657	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:21.704	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:21.704	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:21.704	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:21.704	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:22.014	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:22.014	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:22.014	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:22.014	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:22.060	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:22.060	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:22.060	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:22.060	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:22.077	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:22.077	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:22.077	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:22.077	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:22.327	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:22.328	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:22.328	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:22.328	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:22.575	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:22.575	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:22.575	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:22.575	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:23.731	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:23.732	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:23.732	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:23.732	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:24.197	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:24.197	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:24.197	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:24.197	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:24.227	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:24.227	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:24.227	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:24.227	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:24.244	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:24.244	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:24.244	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:24.244	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:24.615	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:24.615	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:24.615	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:24.615	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:25.640	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:25.640	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:25.640	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:25.640	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:26.697	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:26.697	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:26.697	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:26.697	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:27.800	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:27.801	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:27.801	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:27.801	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:28.795	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:28.797	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:28.797	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:28.797	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:31.098	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:31.098	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:31.098	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:31.098	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:32.920	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:32.920	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:32.920	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:32.920	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:33.061	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:33.061	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:33.061	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:33.061	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:35.303	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:35.303	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:35.303	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:35.303	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:37.211	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:37.212	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:37.212	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:37.212	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:38.084	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:38.084	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:38.084	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:38.084	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:39.508	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:39.508	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:39.508	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:39.508	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:40.719	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:40.719	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:40.719	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:40.719	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:41.478	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:41.479	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:41.479	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:41.479	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:41.493	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:41.494	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:41.494	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:41.494	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:41.556	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:41.557	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:41.557	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:41.557	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:41.726	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:41.727	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:41.727	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:41.727	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:43.278	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:43.278	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:43.278	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:43.278	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:43.293	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:43.293	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:43.293	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:43.293	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:44.552	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:44.552	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:44.552	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:44.552	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:44.972	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:44.973	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:44.973	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:44.973	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:45.081	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:45.081	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:45.081	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:45.081	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:47.195	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:47.196	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:47.196	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:47.196	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:49.680	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:49.681	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:49.681	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:49.681	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:50.974	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:50.974	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:50.974	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:50.974	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:52.051	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:52.052	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:52.052	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:52.052	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:52.238	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:52.238	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:52.238	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:52.238	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:52.253	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:52.254	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:52.254	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:52.254	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:52.362	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:52.362	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:52.362	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:52.362	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:52.801	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:52.802	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:52.802	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:52.802	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:52.834	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:52.834	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:52.834	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:52.834	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:53.880	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:53.881	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:53.881	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:53.881	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:54.962	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:54.962	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:54.962	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:54.962	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:54.994	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:54.994	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:54.994	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:54.994	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:55.195	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:55.196	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:55.196	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:55.196	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:58.601	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:58.601	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:58.601	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:58.601	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:58.647	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:58.647	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:58.647	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:58.647	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:43:58.941	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:43:58.941	latihan XAUUSDm,M5: fileHandle: -1
+0	11:43:58.941	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:43:58.941	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:00.309	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:00.328	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:00.328	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:00.328	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:00.401	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:00.401	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:00.401	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:00.401	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:00.555	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:00.555	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:00.555	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:00.555	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:00.603	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:00.603	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:00.603	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:00.603	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:00.836	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:00.836	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:00.836	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:00.836	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:01.178	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:01.178	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:01.178	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:01.178	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:02.465	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:02.465	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:02.465	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:02.465	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:03.286	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:03.286	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:03.286	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:03.286	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:04.733	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:04.733	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:04.733	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:04.733	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:05.336	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:05.337	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:05.337	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:05.337	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:06.160	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:06.161	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:06.161	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:06.161	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:07.635	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:07.635	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:07.635	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:07.635	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:08.396	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:08.396	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:08.396	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:08.396	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:09.064	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:09.064	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:09.064	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:09.064	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:09.141	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:09.141	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:09.141	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:09.141	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:09.188	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:09.188	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:09.188	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:09.188	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:09.856	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:09.856	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:09.856	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:09.856	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:13.121	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:13.121	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:13.121	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:13.121	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:14.195	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:14.196	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:14.196	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:14.196	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:19.087	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:19.087	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:19.087	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:19.087	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:20.684	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:20.684	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:20.684	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:20.684	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:22.629	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:22.629	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:22.629	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:22.629	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:24.007	latihan XAUUSDm,M5: ?? Memeriksa waktu news...
+0	11:44:24.008	latihan XAUUSDm,M5: fileHandle: -1
+0	11:44:24.008	latihan XAUUSDm,M5: INVALID_HANDLE: -1
+0	11:44:24.008	latihan XAUUSDm,M5: ? Gagal buka News.json. Error: 5004
+0	11:44:25.194	latihan XAUUSDm,M5: uninit reason 2
+0	11:44:25.201	Expert latihan XAUUSDm,M5: removed
+0	11:44:25.217	Expert latihan XAUUSDm,M5: loaded successfully
+0	11:44:25.241	latihan XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:44:25.241	latihan XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	11:44:25.271	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	11:44:25.341	latihan XAUUSDm,M5: initialized
+3	11:46:17.519	latihan XAUUSDm,M5: shutdown by timeout
+1	11:46:25.048	latihan XAUUSDm,M5: Abnormal termination
+0	11:46:25.048	latihan XAUUSDm,M5: uninit reason 1
+0	11:46:25.071	Expert latihan XAUUSDm,M5: removed
+0	11:46:25.165	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	11:46:44.000	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	11:46:44.037	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	11:46:44.037	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	11:46:44.151	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	12:14:59.746	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3340.258, TP 3340.158, SL 3340.308
+2	12:20:00.129	Madum Scalper EA V6 With SL XAUUSDm,M5: open #796237155 sell stop 0.10 XAUUSDm at 3335.760 sl: 3339.260 tp: 3331.260 ok
+0	12:20:00.129	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3335.76
+0	13:54:59.638	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3334.546, TP 3334.646, SL 3334.496
+2	13:54:59.959	Madum Scalper EA V6 With SL XAUUSDm,M5: open #796371228 buy stop 0.10 XAUUSDm at 3337.323 sl: 3333.823 tp: 3341.823 ok
+0	13:54:59.959	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3337.323
+0	13:57:53.166	Big Profit Scalper XAUUSDm,M5: uninit reason 4
+0	13:57:53.169	Momentum XAUUSDm,M5: uninit reason 4
+0	13:57:53.169	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 4
+0	13:57:53.188	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	13:57:53.194	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	13:57:53.196	Custom indicator Momentum XAUUSDm,M5: removed
+0	13:58:12.465	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	13:58:20.260	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	13:58:20.287	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	13:58:20.287	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	13:58:20.313	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	13:58:20.390	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	13:58:29.832	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	13:58:31.015	Big Profit Scalper XAUUSDm,M5: initialized
+0	14:24:59.660	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3328.362, TP 3328.262, SL 3328.412
+0	14:30:00.311	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+2	14:35:00.765	Madum Scalper EA V6 With SL XAUUSDm,M5: open #796433375 sell stop 0.10 XAUUSDm at 3325.141 sl: 3328.641 tp: 3320.641 ok
+0	14:35:00.765	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3325.141
+0	14:41:15.020	Expert Fileopen USDRUB,H1: loaded successfully
+0	14:41:16.907	Expert Fileopen USDRUB,H1: removed
+0	14:46:25.578	Expert Fileopen USDRUB,H1: loaded successfully
+0	14:46:27.092	Expert Fileopen USDRUB,H1: removed
+0	15:19:27.233	Big Profit Scalper XAUUSDm,M5: uninit reason 4
+0	15:19:27.239	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 4
+0	15:19:27.266	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	15:19:27.270	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	15:19:52.924	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	15:19:54.408	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:20:00.043	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3329.457, TP 3329.557, SL 3329.407
+0	16:09:59.543	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3328.088, TP 3327.988, SL 3328.138
+0	17:03:58.604	Big Profit Scalper XAUUSDm,M5: uninit reason 9
+0	17:03:58.685	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	20:53:20.375	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	20:53:20.481	Big Profit Scalper XAUUSDm,M5: initialized
+0	20:53:32.708	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	20:53:41.821	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	20:53:41.867	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	20:53:41.873	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	20:53:41.935	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	20:53:42.078	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	20:55:01.376	Big Profit Scalper XAUUSDm,M5: uninit reason 1
+0	20:55:01.376	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	20:55:05.504	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	20:55:07.910	Madum Indicator XAUUSDm,M5: initialized
+0	20:57:14.590	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	20:57:14.590	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	20:57:14.603	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	20:57:14.635	Madum Indicator XAUUSDm,M5: initialized
+0	20:59:24.688	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	20:59:24.705	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	20:59:24.719	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	20:59:24.735	Madum Indicator XAUUSDm,M5: initialized
+0	21:00:28.006	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:00:28.038	Madum Indicator XAUUSDm,M5: initialized
+0	21:01:34.366	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:01:34.407	Madum Indicator XAUUSDm,M5: initialized
+0	21:02:22.360	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:02:22.396	Madum Indicator XAUUSDm,M5: initialized
+0	21:02:40.652	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:02:40.700	Madum Indicator XAUUSDm,M5: initialized
+0	21:03:03.764	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:03:03.808	Madum Indicator XAUUSDm,M5: initialized
+0	21:04:19.988	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:04:20.003	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:04:20.019	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:04:20.043	Madum Indicator XAUUSDm,M5: initialized
+0	21:05:18.069	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:05:18.078	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:05:18.093	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:05:18.125	Madum Indicator XAUUSDm,M5: initialized
+0	21:06:21.712	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:06:21.712	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:06:21.727	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:06:21.759	Madum Indicator XAUUSDm,M5: initialized
+3	21:06:47.277	Madum Indicator XAUUSDm,M5: indicator is too slow, 8203 ms. rewrite the indicator, please
+0	21:07:03.886	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 9
+0	21:07:03.945	Madum Indicator XAUUSDm,M5: uninit reason 9
+0	21:07:05.321	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	21:07:05.344	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:07:13.108	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:07:13.125	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	21:07:13.125	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	21:10:03.744	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:10:03.760	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	21:10:03.760	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	21:11:58.456	Compiling 'Madum Indicator'
+0	21:12:01.556	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:12:01.572	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	21:12:01.572	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	21:15:17.241	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:15:17.257	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	21:15:17.257	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1000; TrailingStartPips=400; TrailingStepPips=60; MagicNumber=111111; StopLossPips=3500; BlockStartHourWIB=18; BlockStartMinuteWIB=0; BlockEndHourWIB=20; BlockEndMinuteWIB=30; 
+0	21:15:17.290	Madum Indicator XAUUSDm,M5: initialized
+0	21:15:21.021	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	21:15:21.021	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	21:15:21.076	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	21:15:21.201	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	21:15:38.496	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:15:38.518	Madum Indicator XAUUSDm,M5: initialized
+0	21:15:59.685	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:15:59.726	Madum Indicator XAUUSDm,M5: initialized
+0	21:17:16.319	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:17:16.319	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:17:16.349	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:17:16.369	Madum Indicator XAUUSDm,M5: initialized
+0	21:17:21.314	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:17:21.314	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:17:21.337	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:17:21.359	Madum Indicator XAUUSDm,M5: initialized
+0	21:17:50.977	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:17:51.024	Madum Indicator XAUUSDm,M5: initialized
+0	21:18:18.918	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:18:18.950	Madum Indicator XAUUSDm,M5: initialized
+0	21:18:33.129	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:18:33.160	Madum Indicator XAUUSDm,M5: initialized
+0	21:18:46.202	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:18:46.233	Madum Indicator XAUUSDm,M5: initialized
+0	21:18:59.416	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:18:59.447	Madum Indicator XAUUSDm,M5: initialized
+0	21:19:07.644	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	21:19:07.650	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:19:18.695	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 4
+0	21:19:18.759	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	21:19:28.071	Custom indicator Big Profit Scalper XAUUSDm,H1: loaded successfully
+0	21:19:32.017	Big Profit Scalper XAUUSDm,H1: initialized
+0	21:19:35.379	Big Profit Scalper XAUUSDm,H1: uninit reason 3
+0	21:19:35.379	Big Profit Scalper XAUUSDm,M5: initialized
+0	21:20:20.496	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:20:21.936	Madum Indicator XAUUSDm,M5: initialized
+0	21:20:37.593	Big Profit Scalper XAUUSDm,M5: uninit reason 1
+0	21:20:37.609	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	21:21:25.942	Custom indicator Parabolic XAUUSDm,M5: loaded successfully
+0	21:21:27.095	Parabolic XAUUSDm,M5: initialized
+0	21:21:31.021	Parabolic XAUUSDm,M5: uninit reason 1
+0	21:21:31.021	Custom indicator Parabolic XAUUSDm,M5: removed
+0	21:22:23.248	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:22:23.251	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:22:23.274	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:22:23.293	Madum Indicator XAUUSDm,M5: initialized
+0	21:22:40.439	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:22:40.439	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:22:40.464	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:22:40.480	Madum Indicator XAUUSDm,M5: initialized
+0	21:24:33.298	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:24:33.298	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:24:33.314	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:24:33.346	Madum Indicator XAUUSDm,M5: initialized
+0	21:24:53.088	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:24:53.120	Madum Indicator XAUUSDm,M5: initialized
+0	21:25:50.255	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:25:50.262	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:25:50.283	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:25:50.303	Madum Indicator XAUUSDm,M5: initialized
+0	21:27:00.342	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	21:27:01.556	Big Profit Scalper XAUUSDm,M5: initialized
+0	21:27:34.674	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:27:34.678	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:27:34.688	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:27:34.713	Madum Indicator XAUUSDm,M5: initialized
+0	21:27:44.686	Big Profit Scalper XAUUSDm,M5: uninit reason 1
+0	21:27:44.686	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	21:28:12.964	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:28:12.995	Madum Indicator XAUUSDm,M5: initialized
+0	21:28:22.760	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:28:22.804	Madum Indicator XAUUSDm,M5: initialized
+0	21:28:28.124	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:28:28.166	Madum Indicator XAUUSDm,M5: initialized
+0	21:28:32.965	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:28:32.996	Madum Indicator XAUUSDm,M5: initialized
+0	21:28:42.521	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:28:42.566	Madum Indicator XAUUSDm,M5: initialized
+0	21:28:58.044	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:28:58.076	Madum Indicator XAUUSDm,M5: initialized
+0	21:29:03.500	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:29:03.533	Madum Indicator XAUUSDm,M5: initialized
+0	21:29:11.542	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:29:11.574	Madum Indicator XAUUSDm,M5: initialized
+0	21:29:16.522	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:29:16.554	Madum Indicator XAUUSDm,M5: initialized
+0	21:29:21.500	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:29:21.548	Madum Indicator XAUUSDm,M5: initialized
+0	21:29:30.525	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:29:30.554	Madum Indicator XAUUSDm,M5: initialized
+0	21:29:58.299	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:29:58.331	Madum Indicator XAUUSDm,M5: initialized
+0	21:30:29.224	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:30:29.269	Madum Indicator XAUUSDm,M5: initialized
+0	21:30:43.413	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:30:43.452	Madum Indicator XAUUSDm,M5: initialized
+0	21:31:11.778	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:31:11.803	Madum Indicator XAUUSDm,M5: initialized
+0	21:31:53.136	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:31:53.167	Madum Indicator XAUUSDm,M5: initialized
+0	21:32:19.499	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:32:19.531	Madum Indicator XAUUSDm,M5: initialized
+0	21:32:38.334	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:32:38.377	Madum Indicator XAUUSDm,M5: initialized
+0	21:34:00.023	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:34:00.029	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:34:00.045	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:34:00.080	Madum Indicator XAUUSDm,M5: initialized
+0	21:34:26.430	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:34:26.465	Madum Indicator XAUUSDm,M5: initialized
+0	21:34:56.620	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:34:56.651	Madum Indicator XAUUSDm,M5: initialized
+0	21:35:11.918	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:35:11.950	Madum Indicator XAUUSDm,M5: initialized
+0	21:35:24.237	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:35:24.268	Madum Indicator XAUUSDm,M5: initialized
+0	21:35:32.724	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	21:35:32.763	Madum Indicator XAUUSDm,M5: initialized
+0	21:53:48.746	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	21:53:48.762	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:53:48.778	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:53:48.794	Madum Indicator XAUUSDm,M5: initialized
+0	21:53:59.550	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	21:53:59.556	Madum Indicator XAUUSDm,M15: initialized
+0	21:54:05.656	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	21:54:05.672	Madum Indicator XAUUSDm,M30: initialized
+0	21:54:07.213	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	21:54:07.213	Madum Indicator XAUUSDm,M15: initialized
+0	21:54:08.170	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	21:54:08.207	Madum Indicator XAUUSDm,M1: initialized
+0	21:54:14.887	Madum Indicator XAUUSDm,M1: uninit reason 3
+0	21:54:14.887	Madum Indicator XAUUSDm,M5: initialized
+0	21:54:49.940	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	21:54:51.123	Big Profit Scalper XAUUSDm,M5: initialized
+0	21:56:27.729	Madum Indicator XAUUSDm,M5: uninit reason 1
+0	21:56:27.729	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:56:31.945	Big Profit Scalper XAUUSDm,M5: uninit reason 4
+0	21:56:31.956	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	21:56:36.427	Custom indicator Big Profit Scalper XAUUSDm,H1: loaded successfully
+0	21:56:37.661	Big Profit Scalper XAUUSDm,H1: initialized
+0	21:56:42.822	Custom indicator Big Profit Scalper XAUUSDm,H1: loaded successfully
+0	21:56:44.414	Custom indicator Big Profit Scalper XAUUSDm,H1: removed
+0	21:56:45.717	Big Profit Scalper XAUUSDm,H1: uninit reason 3
+0	21:56:45.733	Big Profit Scalper XAUUSDm,M5: initialized
+0	21:59:25.747	Big Profit Scalper XAUUSDm,M5: uninit reason 1
+0	21:59:25.747	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	21:59:32.000	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:59:32.000	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:59:38.190	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:59:38.190	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	21:59:50.018	Custom indicator Madum Indicator XAUUSDm,H1: loaded successfully
+0	21:59:50.018	Custom indicator Madum Indicator XAUUSDm,H1: removed
+0	21:59:54.659	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	21:59:54.659	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	22:00:56.996	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	22:00:58.498	Madum Indicator XAUUSDm,M5: initialized
+0	22:02:02.867	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	22:02:02.883	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	22:02:02.899	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	22:02:02.915	Madum Indicator XAUUSDm,M5: initialized
+0	22:02:32.893	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:02:32.925	Madum Indicator XAUUSDm,M5: initialized
+0	22:02:45.819	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:02:45.862	Madum Indicator XAUUSDm,M5: initialized
+0	22:03:12.563	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:03:12.606	Madum Indicator XAUUSDm,M5: initialized
+0	22:03:25.620	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:03:25.655	Madum Indicator XAUUSDm,M5: initialized
+0	22:03:37.409	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:03:37.441	Madum Indicator XAUUSDm,M5: initialized
+0	22:04:04.043	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:04:04.083	Madum Indicator XAUUSDm,M5: initialized
+0	22:04:11.962	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:04:11.993	Madum Indicator XAUUSDm,M5: initialized
+0	22:04:19.802	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:04:19.846	Madum Indicator XAUUSDm,M5: initialized
+0	22:04:27.199	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:04:27.246	Madum Indicator XAUUSDm,M5: initialized
+0	22:08:51.415	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:08:51.447	Madum Indicator XAUUSDm,M5: initialized
+0	22:09:07.539	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:09:07.570	Madum Indicator XAUUSDm,M5: initialized
+0	22:09:25.090	Madum Indicator XAUUSDm,M5: uninit reason 5
+0	22:09:25.122	Madum Indicator XAUUSDm,M5: initialized
+0	22:12:09.764	Custom indicator OsMA XAUUSDm,M5: loaded successfully
+0	22:12:11.113	OsMA XAUUSDm,M5: initialized
+0	22:13:31.668	Custom indicator Momentum XAUUSDm,M5: loaded successfully
+0	22:13:32.816	Momentum XAUUSDm,M5: initialized
+0	22:13:43.591	OsMA XAUUSDm,M5: uninit reason 1
+0	22:13:43.591	Custom indicator OsMA XAUUSDm,M5: removed
+0	22:13:45.258	Momentum XAUUSDm,M5: uninit reason 1
+0	22:13:45.258	Custom indicator Momentum XAUUSDm,M5: removed
+0	22:13:47.786	Custom indicator Stochastic XAUUSDm,M5: loaded successfully
+0	22:13:48.925	Stochastic XAUUSDm,M5: initialized
+0	22:14:25.927	Stochastic XAUUSDm,M5: uninit reason 5
+0	22:14:25.961	Stochastic XAUUSDm,M5: initialized
+0	22:14:45.466	Stochastic XAUUSDm,M5: uninit reason 5
+0	22:14:45.506	Stochastic XAUUSDm,M5: initialized
+0	22:15:05.427	Stochastic XAUUSDm,M5: uninit reason 5
+0	22:15:05.461	Stochastic XAUUSDm,M5: initialized
+0	22:15:43.901	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	22:15:43.909	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	22:15:43.934	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	22:15:43.964	Madum Indicator XAUUSDm,M5: initialized
+0	22:15:54.105	Madum Indicator XAUUSDm,M5: uninit reason 4
+0	22:15:54.105	Stochastic XAUUSDm,M5: uninit reason 4
+0	22:15:54.105	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	22:15:54.105	Custom indicator Stochastic XAUUSDm,M5: removed
+0	22:16:08.244	Custom indicator Madum Indicator XAUUSDm,H1: loaded successfully
+0	22:16:09.487	Madum Indicator XAUUSDm,H1: initialized
+0	22:16:18.081	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	22:16:18.081	Madum Indicator XAUUSDm,M5: initialized
+0	22:18:29.876	Madum Indicator XAUUSDm,M5: uninit reason 2
+0	22:18:29.879	Custom indicator Madum Indicator XAUUSDm,M5: removed
+0	22:18:29.892	Custom indicator Madum Indicator XAUUSDm,M5: loaded successfully
+0	22:18:29.917	Madum Indicator XAUUSDm,M5: initialized
+1	22:18:29.917	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:19:23.411	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	22:19:23.415	Madum Indicator XAUUSDm,M15: initialized
+1	22:19:23.417	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:19:33.011	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:19:33.014	Madum Indicator XAUUSDm,M30: initialized
+1	22:19:33.014	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:19:35.929	Madum Indicator XAUUSDm,M30: uninit reason 4
+0	22:19:35.929	Custom indicator Madum Indicator XAUUSDm,M30: removed
+0	22:19:40.849	Custom indicator Madum Indicator XAUUSDm,H1: loaded successfully
+0	22:19:42.032	Madum Indicator XAUUSDm,H1: initialized
+1	22:19:42.032	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:19:51.872	Custom indicator Madum Indicator XAUUSDm,H1: loaded successfully
+0	22:19:53.136	Madum Indicator XAUUSDm,H1: initialized
+1	22:19:53.136	Madum Indicator XAUUSDm,H1: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:19:54.571	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	22:19:54.571	Madum Indicator XAUUSDm,H1: uninit reason 3
+0	22:19:54.571	Madum Indicator XAUUSDm,M30: initialized
+0	22:19:54.571	Madum Indicator XAUUSDm,M30: initialized
+1	22:19:54.571	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (49,31)
+1	22:19:54.571	Madum Indicator XAUUSDm,M30: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:19:55.375	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	22:19:55.375	Madum Indicator XAUUSDm,M30: uninit reason 3
+0	22:19:55.375	Madum Indicator XAUUSDm,M15: initialized
+0	22:19:55.375	Madum Indicator XAUUSDm,M15: initialized
+1	22:19:55.375	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+1	22:19:55.375	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:20:06.633	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:20:06.646	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:20:06.664	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:20:06.680	Madum Indicator XAUUSDm,M15: initialized
+1	22:20:06.680	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:20:06.680	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:20:06.695	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:20:06.711	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:20:06.729	Madum Indicator XAUUSDm,M15: initialized
+1	22:20:06.729	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:20:12.930	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:20:14.499	Madum Indicator XAUUSDm,M15: initialized
+1	22:20:14.501	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:20:24.936	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:20:24.936	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:20:24.936	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:20:24.952	Madum Indicator XAUUSDm,M5: initialized
+0	22:20:24.954	Madum Indicator XAUUSDm,M5: initialized
+0	22:20:24.954	Madum Indicator XAUUSDm,M5: initialized
+1	22:20:24.959	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (49,31)
+1	22:20:24.965	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (49,31)
+1	22:20:24.974	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:20:26.425	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	22:20:26.425	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	22:20:26.425	Madum Indicator XAUUSDm,M5: uninit reason 3
+0	22:20:26.425	Madum Indicator XAUUSDm,M15: initialized
+0	22:20:26.425	Madum Indicator XAUUSDm,M15: initialized
+0	22:20:26.425	Madum Indicator XAUUSDm,M15: initialized
+1	22:20:26.431	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+1	22:20:26.431	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+1	22:20:26.444	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (49,31)
+0	22:21:18.117	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:21:18.117	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:21:18.149	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:21:18.181	Madum Indicator XAUUSDm,M15: initialized
+1	22:21:18.189	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (50,31)
+0	22:21:18.190	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:21:18.190	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:21:18.215	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:21:18.248	Madum Indicator XAUUSDm,M15: initialized
+1	22:21:18.248	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (50,31)
+0	22:21:18.248	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:21:18.257	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:21:18.274	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:21:18.297	Madum Indicator XAUUSDm,M15: initialized
+1	22:21:18.305	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (50,31)
+0	22:21:21.728	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:21:23.052	Madum Indicator XAUUSDm,M15: initialized
+1	22:21:23.052	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (50,31)
+0	22:22:31.477	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:22:31.485	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:22:31.511	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:22:31.538	Madum Indicator XAUUSDm,M15: initialized
+1	22:22:31.542	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (51,31)
+0	22:22:31.542	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:22:31.542	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:22:31.575	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:22:31.608	Madum Indicator XAUUSDm,M15: initialized
+1	22:22:31.613	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (51,31)
+0	22:22:31.617	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:22:31.621	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:22:31.648	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:22:31.672	Madum Indicator XAUUSDm,M15: initialized
+1	22:22:31.672	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (51,31)
+0	22:22:31.681	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:22:31.686	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:22:31.705	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:22:31.730	Madum Indicator XAUUSDm,M15: initialized
+1	22:22:31.730	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (51,31)
+0	22:22:37.457	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:22:38.666	Madum Indicator XAUUSDm,M15: initialized
+1	22:22:38.670	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (51,31)
+0	22:23:19.980	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:23:19.980	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:23:19.997	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:23:20.031	Madum Indicator XAUUSDm,M15: initialized
+1	22:23:20.035	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	22:23:20.035	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:23:20.039	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:23:20.056	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:23:20.080	Madum Indicator XAUUSDm,M15: initialized
+1	22:23:20.080	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	22:23:20.080	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:23:20.088	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:23:20.105	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:23:20.129	Madum Indicator XAUUSDm,M15: initialized
+1	22:23:20.129	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	22:23:20.129	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:23:20.137	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:23:20.154	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:23:20.179	Madum Indicator XAUUSDm,M15: initialized
+1	22:23:20.179	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	22:23:20.179	Madum Indicator XAUUSDm,M15: uninit reason 2
+0	22:23:20.188	Custom indicator Madum Indicator XAUUSDm,M15: removed
+0	22:23:20.204	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:23:20.228	Madum Indicator XAUUSDm,M15: initialized
+1	22:23:20.228	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	22:23:23.010	Custom indicator Madum Indicator XAUUSDm,M15: loaded successfully
+0	22:23:24.186	Madum Indicator XAUUSDm,M15: initialized
+1	22:23:24.193	Madum Indicator XAUUSDm,M15: array out of range in 'Madum Indicator.mq4' (57,31)
+0	22:30:06.505	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:30:06.505	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:30:06.505	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:30:06.505	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:30:06.505	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:30:06.505	Madum Indicator XAUUSDm,M15: uninit reason 3
+0	22:30:06.513	Madum Indicator XAUUSDm,M5: initialized
+0	22:30:06.513	Madum Indicator XAUUSDm,M5: initialized
+0	22:30:06.513	Madum Indicator XAUUSDm,M5: initialized
+0	22:30:06.513	Madum Indicator XAUUSDm,M5: initialized
+0	22:30:06.513	Madum Indicator XAUUSDm,M5: initialized
+0	22:30:06.521	Madum Indicator XAUUSDm,M5: initialized
+1	22:30:06.522	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	22:30:06.530	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	22:30:06.538	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	22:30:06.544	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	22:30:06.546	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+1	22:30:06.546	Madum Indicator XAUUSDm,M5: array out of range in 'Madum Indicator.mq4' (57,31)
+0	22:32:09.271	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	22:32:10.576	Big Profit Scalper XAUUSDm,M5: initialized

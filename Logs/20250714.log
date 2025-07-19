@@ -1,0 +1,204 @@
+0	00:34:59.719	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	01:10:11.154	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 9
+0	01:10:12.245	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: removed
+0	01:10:22.595	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: loaded successfully
+0	01:10:22.595	Madum Scalper EA V6 With SL BTCUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	01:10:24.776	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	01:10:24.776	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	01:10:24.804	Big Profit Scalper BTCUSDm,M5: cannot set timer (1)
+0	01:10:24.860	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	01:54:59.776	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	01:59:59.785	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	02:05:00.076	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	02:10:00.019	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	03:10:00.268	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	03:14:59.864	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	03:20:00.041	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	04:09:59.775	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal SELL STOP: Error 130
+0	05:39:59.741	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	06:09:59.753	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal SELL STOP: Error 130
+0	06:49:59.518	Madum Scalper EA V6 With SL BTCUSDm,M5: ? Gagal BUY STOP: Error 130
+0	07:04:06.777	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 9
+0	07:04:07.005	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: removed
+0	10:57:13.578	Expert Madum Scalper EA V6 With SL BTCUSDm,M5: loaded successfully
+0	10:57:13.579	Madum Scalper EA V6 With SL BTCUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	10:57:15.949	Madum Scalper EA V6 With SL BTCUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	10:57:15.949	Madum Scalper EA V6 With SL BTCUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	10:57:15.984	Big Profit Scalper BTCUSDm,M5: cannot set timer (1)
+0	10:57:16.055	Madum Scalper EA V6 With SL BTCUSDm,M5: initialized
+0	10:58:43.636	Madum Scalper EA V6 With SL BTCUSDm,M5: uninit reason 3
+0	10:58:43.705	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	10:58:43.705	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	10:58:43.730	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	10:58:43.798	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	11:24:59.484	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	11:29:58.674	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	11:34:59.148	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	12:08:34.109	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 9
+0	12:08:34.618	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	12:08:46.243	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	12:08:46.243	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	12:08:48.384	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	12:08:48.384	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	12:08:48.413	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	12:08:48.470	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	12:34:58.498	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+0	12:39:58.587	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? Arah candle tidak sesuai sinyal. Entry dibatalkan.
+2	12:44:58.805	Madum Scalper EA V6 With SL XAUUSDm,M5: open #791422218 sell stop 0.10 XAUUSDm at 3353.384 sl: 3356.384 tp: 3348.384 ok
+0	12:44:58.805	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3353.384
+2	13:19:58.865	Madum Scalper EA V6 With SL XAUUSDm,M5: open #791469670 buy stop 0.10 XAUUSDm at 3364.833 sl: 3361.833 tp: 3369.833 ok
+0	13:19:58.865	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3364.833
+0	13:39:15.430	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 9
+0	13:39:15.703	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	13:39:17.189	Compiling 'latihan'
+0	13:39:19.543	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	13:39:19.544	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	13:39:21.673	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	13:39:21.673	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	13:39:21.702	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	13:39:21.763	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+2	13:51:23.397	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3364.833 tp: 3369.833 ok
+2	13:52:48.162	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.349 tp: 3369.833 ok
+2	13:52:48.504	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.385 tp: 3369.833 ok
+2	13:53:37.567	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.511 tp: 3369.833 ok
+2	13:53:39.133	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.513 tp: 3369.833 ok
+2	13:53:39.288	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.635 tp: 3369.833 ok
+2	13:53:40.922	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.641 tp: 3369.833 ok
+2	13:53:41.123	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.870 tp: 3369.833 ok
+2	13:53:41.841	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.882 tp: 3369.833 ok
+2	13:53:42.878	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.902 tp: 3369.833 ok
+2	13:53:43.148	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.926 tp: 3369.833 ok
+2	13:53:43.303	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3366.979 tp: 3369.833 ok
+2	13:53:43.801	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.004 tp: 3369.833 ok
+2	13:53:44.811	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.005 tp: 3369.833 ok
+2	13:53:45.294	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.061 tp: 3369.833 ok
+2	13:53:45.449	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.215 tp: 3369.833 ok
+2	13:53:45.840	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.270 tp: 3369.833 ok
+2	13:53:55.896	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.291 tp: 3369.833 ok
+2	13:53:56.098	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.444 tp: 3369.833 ok
+2	13:54:06.603	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791469670 buy 0.10 XAUUSDm at 3364.833 sl: 3367.456 tp: 3369.833 ok
+0	15:08:34.717	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	15:08:36.153	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:09:02.331	Big Profit Scalper XAUUSDm,M5: uninit reason 5
+0	15:09:02.366	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:09:17.652	Big Profit Scalper XAUUSDm,M5: uninit reason 5
+0	15:09:17.689	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:29:58.723	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3367.478, TP 3367.378, SL 3367.528
+2	15:34:58.794	Madum Scalper EA V6 With SL XAUUSDm,M5: open #791667411 sell stop 0.10 XAUUSDm at 3362.433 sl: 3365.433 tp: 3357.433 ok
+0	15:34:58.796	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3362.433
+0	15:45:35.485	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 9
+0	15:45:35.491	Big Profit Scalper XAUUSDm,M5: uninit reason 9
+0	15:45:36.251	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	15:45:36.255	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	15:45:39.062	Compiling 'Agresive Scalper'
+0	15:45:41.265	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	15:45:41.275	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	15:45:41.275	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	15:45:41.298	Big Profit Scalper XAUUSDm,M5: initialized
+0	15:45:43.520	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	15:45:43.520	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	15:45:43.548	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	15:45:43.608	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	16:59:58.440	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3370.277, TP 3370.377, SL 3370.227
+2	17:00:02.320	Madum Scalper EA V6 With SL XAUUSDm,M5: open #791759622 buy stop 0.10 XAUUSDm at 3372.078 sl: 3369.078 tp: 3377.078 ok
+0	17:00:02.320	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3372.078
+2	17:06:00.068	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791759622 buy 0.10 XAUUSDm at 3372.078 sl: 3372.078 tp: 3377.078 ok
+2	17:06:31.281	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791759622 buy 0.10 XAUUSDm at 3372.078 sl: 3373.598 tp: 3377.078 ok
+2	17:06:39.262	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791759622 buy 0.10 XAUUSDm at 3372.078 sl: 3373.600 tp: 3377.078 ok
+2	17:06:39.465	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791759622 buy 0.10 XAUUSDm at 3372.078 sl: 3373.633 tp: 3377.078 ok
+2	17:06:40.057	Madum Scalper EA V6 With SL XAUUSDm,M5: modify #791759622 buy 0.10 XAUUSDm at 3372.078 sl: 3373.696 tp: 3377.078 ok
+0	17:35:05.508	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 9
+0	17:35:05.519	Big Profit Scalper XAUUSDm,M5: uninit reason 9
+0	17:35:06.394	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	17:35:06.398	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	19:58:35.466	Custom indicator Big Profit Scalper XAUUSDm,M5: loaded successfully
+0	19:58:35.484	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: loaded successfully
+0	19:58:35.485	Madum Scalper EA V6 With SL XAUUSDm,M5 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=5000; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1500; TrailingStartPips=2000; TrailingStepPips=500; MagicNumber=222222; StopLossPips=3000; 
+0	19:58:35.526	Big Profit Scalper XAUUSDm,M5: initialized
+0	19:58:39.260	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	19:58:39.261	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+1	19:58:39.332	Big Profit Scalper XAUUSDm,M5: cannot set timer (1)
+0	19:58:39.452	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	19:59:45.810	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 3
+0	19:59:45.821	Big Profit Scalper XAUUSDm,M5: uninit reason 3
+0	19:59:45.824	Big Profit Scalper XAUUSDm,M15: initialized
+0	19:59:45.828	Madum Scalper EA V6 With SL XAUUSDm,M15: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	19:59:45.828	Madum Scalper EA V6 With SL XAUUSDm,M15: ?? StopsLevel broker: 0.0 point(s)
+1	19:59:45.889	Big Profit Scalper XAUUSDm,M15: cannot set timer (1)
+0	19:59:45.896	Madum Scalper EA V6 With SL XAUUSDm,M15: initialized
+0	19:59:51.049	Madum Scalper EA V6 With SL XAUUSDm,M15: uninit reason 3
+0	19:59:51.059	Big Profit Scalper XAUUSDm,M15: uninit reason 3
+0	19:59:51.086	Big Profit Scalper XAUUSDm,M30: initialized
+0	19:59:51.168	Madum Scalper EA V6 With SL XAUUSDm,M30: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	19:59:51.168	Madum Scalper EA V6 With SL XAUUSDm,M30: ?? StopsLevel broker: 0.0 point(s)
+1	19:59:51.236	Big Profit Scalper XAUUSDm,M30: cannot set timer (1)
+0	19:59:51.237	Madum Scalper EA V6 With SL XAUUSDm,M30: initialized
+0	19:59:52.673	Madum Scalper EA V6 With SL XAUUSDm,M30: uninit reason 3
+0	19:59:52.678	Big Profit Scalper XAUUSDm,M30: uninit reason 3
+0	19:59:52.705	Big Profit Scalper XAUUSDm,H1: initialized
+0	19:59:52.787	Madum Scalper EA V6 With SL XAUUSDm,H1: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	19:59:52.787	Madum Scalper EA V6 With SL XAUUSDm,H1: ?? StopsLevel broker: 0.0 point(s)
+1	19:59:52.832	Big Profit Scalper XAUUSDm,H1: cannot set timer (1)
+0	19:59:52.832	Madum Scalper EA V6 With SL XAUUSDm,H1: initialized
+0	19:59:59.804	Madum Scalper EA V6 With SL XAUUSDm,H1: uninit reason 3
+0	19:59:59.814	Big Profit Scalper XAUUSDm,H1: uninit reason 3
+0	19:59:59.815	Big Profit Scalper XAUUSDm,M30: initialized
+0	19:59:59.818	Madum Scalper EA V6 With SL XAUUSDm,M30: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	19:59:59.818	Madum Scalper EA V6 With SL XAUUSDm,M30: ?? StopsLevel broker: 0.0 point(s)
+0	19:59:59.818	Madum Scalper EA V6 With SL XAUUSDm,M30: initialized
+0	20:00:00.226	Madum Scalper EA V6 With SL XAUUSDm,M30: uninit reason 3
+0	20:00:00.235	Big Profit Scalper XAUUSDm,M30: uninit reason 3
+0	20:00:00.236	Big Profit Scalper XAUUSDm,M15: initialized
+0	20:00:00.238	Madum Scalper EA V6 With SL XAUUSDm,M15: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	20:00:00.238	Madum Scalper EA V6 With SL XAUUSDm,M15: ?? StopsLevel broker: 0.0 point(s)
+0	20:00:00.238	Madum Scalper EA V6 With SL XAUUSDm,M15: initialized
+0	20:00:02.082	Madum Scalper EA V6 With SL XAUUSDm,M15: uninit reason 3
+0	20:00:02.096	Big Profit Scalper XAUUSDm,M15: uninit reason 3
+0	20:00:02.096	Big Profit Scalper XAUUSDm,M5: initialized
+0	20:00:02.180	Madum Scalper EA V6 With SL XAUUSDm,M5: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	20:00:02.180	Madum Scalper EA V6 With SL XAUUSDm,M5: ?? StopsLevel broker: 0.0 point(s)
+0	20:00:02.297	Madum Scalper EA V6 With SL XAUUSDm,M5: initialized
+0	20:29:57.731	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3355.471, TP 3355.571, SL 3355.421
+2	20:29:58.327	Madum Scalper EA V6 With SL XAUUSDm,M5: open #792046259 buy stop 0.10 XAUUSDm at 3358.683 sl: 3355.683 tp: 3363.683 ok
+0	20:29:58.327	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3358.683
+0	20:29:58.327	Madum Scalper EA V6 With SL XAUUSDm,M5: ? TP tercapai. Pending orders akan dihapus.
+2	20:29:58.527	Madum Scalper EA V6 With SL XAUUSDm,M5: delete #792046259 buy stop 0.10 XAUUSDm at 3358.683 sl: 3355.683 tp: 3363.683 ok
+0	21:09:58.554	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3354.670, TP 3354.570, SL 3354.720
+2	21:14:58.117	Madum Scalper EA V6 With SL XAUUSDm,M5: open #792121894 sell stop 0.10 XAUUSDm at 3349.743 sl: 3352.743 tp: 3344.743 ok
+0	21:14:58.117	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3349.743
+0	21:14:58.117	Madum Scalper EA V6 With SL XAUUSDm,M5: ? TP tercapai. Pending orders akan dihapus.
+2	21:14:58.293	Madum Scalper EA V6 With SL XAUUSDm,M5: delete #792121894 sell stop 0.10 XAUUSDm at 3349.743 sl: 3352.743 tp: 3344.743 ok
+0	22:09:57.684	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper BUY @ 3348.390, TP 3348.490, SL 3348.340
+2	22:09:58.537	Madum Scalper EA V6 With SL XAUUSDm,M5: open #792236213 buy stop 0.10 XAUUSDm at 3350.784 sl: 3347.784 tp: 3355.784 ok
+0	22:09:58.537	Madum Scalper EA V6 With SL XAUUSDm,M5: ? BUY STOP order placed at 3350.784
+0	22:09:58.537	Madum Scalper EA V6 With SL XAUUSDm,M5: ? TP tercapai. Pending orders akan dihapus.
+2	22:09:58.698	Madum Scalper EA V6 With SL XAUUSDm,M5: delete #792236213 buy stop 0.10 XAUUSDm at 3350.784 sl: 3347.784 tp: 3355.784 ok
+0	22:59:57.552	Big Profit Scalper XAUUSDm,M5: Alert: XAUUSDm, M5: SuperProfitScalper SELL @ 3345.105, TP 3345.005, SL 3345.155
+2	23:04:57.810	Madum Scalper EA V6 With SL XAUUSDm,M5: open #792305895 sell stop 0.10 XAUUSDm at 3340.044 sl: 3343.044 tp: 3335.044 ok
+0	23:04:57.810	Madum Scalper EA V6 With SL XAUUSDm,M5: ? SELL STOP order placed at 3340.044
+0	23:04:57.810	Madum Scalper EA V6 With SL XAUUSDm,M5: ? TP tercapai. Pending orders akan dihapus.
+2	23:04:57.964	Madum Scalper EA V6 With SL XAUUSDm,M5: delete #792305895 sell stop 0.10 XAUUSDm at 3340.044 sl: 3343.044 tp: 3335.044 ok
+0	23:29:12.150	Big Profit Scalper XAUUSDm,M5: uninit reason 4
+0	23:29:12.151	Madum Scalper EA V6 With SL XAUUSDm,M5: uninit reason 4
+0	23:29:12.176	Expert Madum Scalper EA V6 With SL XAUUSDm,M5: removed
+0	23:29:12.181	Custom indicator Big Profit Scalper XAUUSDm,M5: removed
+0	23:30:09.425	Custom indicator Big Profit Scalper XAUUSDm,M1: loaded successfully
+0	23:30:14.026	Big Profit Scalper XAUUSDm,M1: initialized
+0	23:33:50.496	Expert Madum Scalper EA V6 With SL XAUUSDm,M1: loaded successfully
+0	23:34:09.049	Madum Scalper EA V6 With SL XAUUSDm,M1 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1100; TrailingStartPips=400; TrailingStepPips=50; MagicNumber=111111; StopLossPips=1000; 
+0	23:34:09.071	Madum Scalper EA V6 With SL XAUUSDm,M1: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	23:34:09.071	Madum Scalper EA V6 With SL XAUUSDm,M1: ?? StopsLevel broker: 0.0 point(s)
+1	23:34:09.097	Big Profit Scalper XAUUSDm,M1: cannot set timer (1)
+0	23:34:09.164	Madum Scalper EA V6 With SL XAUUSDm,M1: initialized
+0	23:34:23.580	Madum Scalper EA V6 With SL XAUUSDm,M1: uninit reason 5
+0	23:34:23.593	Madum Scalper EA V6 With SL XAUUSDm,M1: ? EA aktif. Membaca sinyal dari: Big Profit Scalper
+0	23:34:23.593	Madum Scalper EA V6 With SL XAUUSDm,M1: ?? StopsLevel broker: 0.0 point(s)
+0	23:34:23.593	Madum Scalper EA V6 With SL XAUUSDm,M1: initialized
+0	23:34:23.623	Madum Scalper EA V6 With SL XAUUSDm,M1 inputs: IndicatorName=Big Profit Scalper; LotSize=0.1; Slippage=3; TakeProfitPips=4500; OnlyOncePerCandle=true; OrdersPerSignal=1; MultiOrder=false; BreakEvenPips=1100; TrailingStartPips=400; TrailingStepPips=50; MagicNumber=111111; StopLossPips=1000; 
+0	23:45:58.798	Big Profit Scalper XAUUSDm,M1: Alert: XAUUSDm, M1: SuperProfitScalper SELL @ 3348.045, TP 3347.945, SL 3348.095
+2	23:46:58.128	Madum Scalper EA V6 With SL XAUUSDm,M1: open #792346317 sell stop 0.10 XAUUSDm at 3343.622 sl: 3344.622 tp: 3339.122 ok
+0	23:46:58.128	Madum Scalper EA V6 With SL XAUUSDm,M1: ? SELL STOP order placed at 3343.622
+0	23:55:57.458	Big Profit Scalper XAUUSDm,M1: Alert: XAUUSDm, M1: SuperProfitScalper BUY @ 3347.730, TP 3347.830, SL 3347.680
+0	23:55:57.461	Big Profit Scalper XAUUSDm,M1: Alert: XAUUSDm, M1: SuperProfitScalper BUY @ 3347.730, TP 3347.830, SL 3347.680
+2	23:55:57.697	Madum Scalper EA V6 With SL XAUUSDm,M1: open #792354474 buy stop 0.10 XAUUSDm at 3351.733 sl: 3350.733 tp: 3356.233 ok
+0	23:55:57.697	Madum Scalper EA V6 With SL XAUUSDm,M1: ? BUY STOP order placed at 3351.733
